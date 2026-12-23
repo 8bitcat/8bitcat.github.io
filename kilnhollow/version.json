@@ -1,7 +1,7 @@
 {
-  "version": "1.2.1",
-  "title": "Åtta förbättringar till verkstaden",
-  "zip": "app-paket/kilnhollow-1.2.1.zip",
-  "sha256": "ca30673701aa4894599622a991084daf5af42133c721df124df197271d76bf8f",
+  "version": "1.2.2",
+  "title": "Safer purchases",
+  "zip": "app-paket/kilnhollow-1.2.2.zip",
+  "sha256": "f287c208c205408a501d46bf99e08d35624ce93124ad697acb1a7605165e391c",
   "minApp": "1.0.0"
 }
