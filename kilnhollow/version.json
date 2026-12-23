@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
-  "title": "",
-  "zip": "",
-  "sha256": "",
+  "version": "1.2.0",
+  "title": "Hela spelet omritat",
+  "zip": "app-paket/kilnhollow-1.2.0.zip",
+  "sha256": "57a36973f33260866716a69421b599178404dc06f6d282e6bc195cb377a3eafd",
   "minApp": "1.0.0"
 }
