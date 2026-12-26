@@ -1,1 +1,6 @@
-{ "version": "1.0.0" }
+{
+  "version": "1.0.1",
+  "title": "New things",
+  "zip": "app-paket/toy-1.0.1.zip",
+  "sha256": "733eb9c3e67b99ab007eb2cfa610d528311da8c79c82a172b1979d7e4d99c06d"
+}
