@@ -1,7 +1,7 @@
 {
-  "version": "1.3.4",
-  "title": "A clearer guide",
+  "version": "1.3.5",
+  "title": "Every tap on a button now counts",
   "minApp": "1.3",
-  "zip": "https://github.com/8bitcat/8bitcat.github.io/releases/download/brainrot-1.3.4/brainrot-1.3.4.zip",
-  "sha256": "a228c988f8a8f53ff060df5d5510dcdbfa2b5aece50c80cbe2274f585fe030e5"
+  "zip": "https://github.com/8bitcat/8bitcat.github.io/releases/download/brainrot-1.3.5/brainrot-1.3.5.zip",
+  "sha256": "2c5a16a46aaf4bba22cefacde8fe4766923bd9b22d005c4aafb38385c16fcfc8"
 }
