@@ -1,7 +1,7 @@
 {
-  "version": "1.6.2",
-  "title": "Buttons now react to every tap, even when the menu is updating.",
+  "version": "1.6.3",
+  "title": "A new loading screen with the troll shows how far the game has loaded",
   "minApp": "1.6",
-  "zip": "https://github.com/8bitcat/8bitcat.github.io/releases/download/lastfire-1.6.2/lastfire-1.6.2.zip",
-  "sha256": "32979814636d0f08f5ec0cd7e0effc5fdd0be939c2cbba6f6914e47c5b87c699"
+  "zip": "https://github.com/8bitcat/8bitcat.github.io/releases/download/lastfire-1.6.3/lastfire-1.6.3.zip",
+  "sha256": "9b39a6bfe69926a3e1314d6bea362c6601748767bb5389c554ebf304f5b27ae5"
 }
