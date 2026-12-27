@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "title": "Improve every room in small steps and earn stars on the signs. Your daily gift now waits for you if you miss a day.",
-  "zip": "app-paket/hotel-1.0.3.zip",
-  "sha256": "9a6cb9de133a6beb51f154b9aceac9d890d6c9a5177dd4ca9d56de8f22de4dc8"
+  "version": "1.0.4",
+  "title": "Buttons now react to every tap, even when the menu is updating.",
+  "zip": "app-paket/hotel-1.0.4.zip",
+  "sha256": "335fb3f6e30711b8ada234000dcd561f4de7150971a4689d5d8937ce338f22c6"
 }
