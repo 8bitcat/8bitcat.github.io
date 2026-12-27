@@ -1,7 +1,7 @@
 {
-  "version": "1.2.3",
-  "title": "Every tap on a button now counts",
-  "zip": "app-paket/kilnhollow-1.2.3.zip",
-  "sha256": "0fdfdf36648a7116cca88565104b43ba244f64218230daaa25805be80733d973",
+  "version": "1.2.4",
+  "title": "Text with fi and fl is easier to read",
+  "zip": "app-paket/kilnhollow-1.2.4.zip",
+  "sha256": "c946005d89dad0d6ac99c577d57b38958f4bddd67fde7638bd5362e7164b90eb",
   "minApp": "1.0.0"
 }
