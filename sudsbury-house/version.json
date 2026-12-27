@@ -1,6 +1,6 @@
 {
-  "version": "1.1.4",
-  "title": "Every tap on a button now counts",
-  "zip": "app-paket/sudsbury-1.1.4.zip",
-  "sha256": "9f857a56da32a5d1ae2364cea2f690a6874f6ad9d75475966e6aa589f162276a"
+  "version": "1.1.5",
+  "title": "Tap the list to repair broken things",
+  "zip": "app-paket/sudsbury-1.1.5.zip",
+  "sha256": "48275e71efdd99565e906b8f122a7de3d29d755d3c071221b8fea33bc6250f19"
 }
