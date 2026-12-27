@@ -1,6 +1,6 @@
 {
-  "version": "1.1.3",
-  "title": "Every tap on a button now counts",
-  "zip": "app-paket/ranch-1.1.3.zip",
-  "sha256": "51e021f116ccf4827c3d8dc67cb9e9c6a0ef9f0c19ae98b66b695f3962ae8479"
+  "version": "1.1.4",
+  "title": "Text with fi and fl is easier to read",
+  "zip": "app-paket/ranch-1.1.4.zip",
+  "sha256": "b849293494727eb3fd58f1dc45210bfaa079ff41eacdad4c5a56214d497bf574"
 }
