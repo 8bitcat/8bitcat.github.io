@@ -1,1 +1,6 @@
-{ "version": "1.0.0" }
+{
+  "version": "1.0.1",
+  "title": "New look, livelier bus, daily matches and shoot-outs you aim yourself",
+  "zip": "app-paket/buss-1.0.1.zip",
+  "sha256": "7824ea46d736d388fd59ea7f71b98c89aa9228f3de31b4b7dde9c0477dd13cba"
+}
