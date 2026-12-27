@@ -1,6 +1,6 @@
 {
-  "version": "1.1.1",
-  "title": "Bygg bryggor till nya öar, och ny grafik i hela spelet",
-  "zip": "app-paket/tipsytug-1.1.1.zip",
-  "sha256": "12b95f74f51b46f1d023945ba82f0eec7a2672f02c26579090a9d412050ff1f5"
+  "version": "1.1.2",
+  "title": "Buttons now react to every tap, even when the menu is updating.",
+  "zip": "app-paket/tipsytug-1.1.2.zip",
+  "sha256": "c4e3090d5cadf1f4e3654349ff32bb3499dad5117dfadad48f6f7acc4c313f90"
 }
