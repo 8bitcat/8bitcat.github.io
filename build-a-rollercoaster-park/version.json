@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "title": "New graphics",
-  "zip": "app-paket/park-1.0.1.zip",
-  "sha256": "52e594eeee71f301cf6b73dce861633fda046f17e4935a9682423e2ffe0d60a7"
+  "version": "1.0.2",
+  "title": "Buttons now react to every tap, even when the menu is updating.",
+  "zip": "app-paket/park-1.0.2.zip",
+  "sha256": "1caf033e1825cc95bbb54afe08d9a2699163402eca7b218aeb8a67c9ae48de73"
 }
