@@ -1,7 +1,7 @@
 {
-  "version": "1.6.1",
-  "title": "Arbetsbänken går att stänga när man spelar ihop",
+  "version": "1.6.2",
+  "title": "Buttons now react to every tap, even when the menu is updating.",
   "minApp": "1.6",
-  "zip": "https://github.com/8bitcat/8bitcat.github.io/releases/download/lastfire-1.6.1/lastfire-1.6.1.zip",
-  "sha256": "1573c973b6fdaf8495954efae3cfd3c7bbf3949814f3643fa1b134e5a51675ac"
+  "zip": "https://github.com/8bitcat/8bitcat.github.io/releases/download/lastfire-1.6.2/lastfire-1.6.2.zip",
+  "sha256": "32979814636d0f08f5ec0cd7e0effc5fdd0be939c2cbba6f6914e47c5b87c699"
 }
