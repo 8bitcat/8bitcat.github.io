@@ -1,6 +1,6 @@
 {
-  "version": "1.4.1",
-  "title": "Machine upgrades, cheaper cafes and coffee brewing while you are away",
-  "zip": "app-paket/cafetycoon-1.4.1.zip",
-  "sha256": "ae74066cbfa62987f47be2af69072405930d85af4c049a0beb447dafff132bcd"
+  "version": "1.4.2",
+  "title": "Buttons now react to every tap, even when the menu is updating.",
+  "zip": "app-paket/cafetycoon-1.4.2.zip",
+  "sha256": "0ef4c1ef2d98c7cb2268c7d58f22a924129dcdf3bf6bea91f09c0891c54f4716"
 }
