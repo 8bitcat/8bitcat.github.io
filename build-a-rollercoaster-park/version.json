@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "title": "Buttons now react to every tap, even when the menu is updating.",
-  "zip": "app-paket/park-1.0.2.zip",
-  "sha256": "1caf033e1825cc95bbb54afe08d9a2699163402eca7b218aeb8a67c9ae48de73"
+  "version": "1.0.3",
+  "title": "A new loading screen with the coaster train shows how far the game has loaded",
+  "zip": "app-paket/park-1.0.3.zip",
+  "sha256": "3c2aa9dad29cdfdf2c2db303dbc771c9a29772c4f766f9cc14b1bf79ac5a0cb3"
 }
