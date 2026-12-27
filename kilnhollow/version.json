@@ -1,7 +1,7 @@
 {
-  "version": "1.2.2",
-  "title": "Safer purchases",
-  "zip": "app-paket/kilnhollow-1.2.2.zip",
-  "sha256": "f287c208c205408a501d46bf99e08d35624ce93124ad697acb1a7605165e391c",
+  "version": "1.2.3",
+  "title": "Every tap on a button now counts",
+  "zip": "app-paket/kilnhollow-1.2.3.zip",
+  "sha256": "0fdfdf36648a7116cca88565104b43ba244f64218230daaa25805be80733d973",
   "minApp": "1.0.0"
 }
