@@ -1,6 +1,6 @@
 {
-  "version": "1.0.6",
-  "title": "The guide always finds its way back after a restart",
-  "zip": "app-paket/makeover-1.0.6.zip",
-  "sha256": "599b1434274b9480614d2194cf505d611204dd7d69c53150be352eb7f448c4e4"
+  "version": "1.0.7",
+  "title": "A quick extra tap can no longer lock the guide",
+  "zip": "app-paket/makeover-1.0.7.zip",
+  "sha256": "ee6a5418c5ecac8f881b10d9fe102bca1c80627c24e3e30c08186fc803572711"
 }
