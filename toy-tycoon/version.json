@@ -1,6 +1,6 @@
 {
-  "version": "0.10.1",
-  "title": "Safer purchases",
-  "zip": "app-paket/toytycoon-0.10.1.zip",
-  "sha256": "4ea83db7a3249a0a669773890bf9e3ecf2ca0802033ed6197a8959efdf73f7d6"
+  "version": "0.10.2",
+  "title": "Buttons now react to every tap, even when the menu is updating.",
+  "zip": "app-paket/toytycoon-0.10.2.zip",
+  "sha256": "d8912d3387955b4098651f59d03c806a218f1fb10055ac747a8fd647bc2d868b"
 }
