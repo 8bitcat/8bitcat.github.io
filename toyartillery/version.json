@@ -1,1 +1,6 @@
-{ "version": "1.0.0", "title": "" }
+{
+ "version": "1.0.1",
+ "title": "Vinden, egna banor, Sista vagnen och medaljer",
+ "zip": "app-paket/toyartillery-1.0.1.zip",
+ "sha256": "fa3365d35552a37204e49386ea6ba7bbe683b402c6b7ab8efe4e086b85174b3a"
+}
