@@ -1,3 +1,6 @@
 {
-  "version": "5.45.0"
+  "version": "5.45.1",
+  "title": "Buttons now react to every tap, even when the menu is updating.",
+  "manifest": "app-paket/imperium-5.45.1.json",
+  "sha256": "1b7ee5d9c70c22f3eda5e23a5448fd99036c050a01fdcbdce7bac478b67e9504"
 }
