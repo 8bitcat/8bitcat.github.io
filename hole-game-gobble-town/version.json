@@ -1,6 +1,6 @@
 {
-  "version": "1.1.1",
-  "title": "Buttons now react to every tap, even when the menu is updating.",
-  "zip": "app-paket/gobble-1.1.1.zip",
-  "sha256": "896aa484fec8f50ce08ce879feb167d9b4cbc221031bfc0e24f8f9bf11b5ed77"
+  "version": "1.1.2",
+  "title": "A new loading screen with Mumsa shows how far the game has loaded.",
+  "zip": "app-paket/gobble-1.1.2.zip",
+  "sha256": "53ed2f0516a3ef63b6c34bad28144691cec2f029f87dc2f299923feade629e7d"
 }
