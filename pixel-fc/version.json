@@ -1,6 +1,6 @@
 {
-  "version": "0.4.2",
-  "title": "Every tap on a button now counts",
-  "zip": "app-paket/pixelfc-0.4.2.zip",
-  "sha256": "f853c85f53a35b7bc723eb2fd99eabaaeb23010552ec90d3e2944e647fb1d59c"
+  "version": "0.4.3",
+  "title": "Text with fi and fl is easier to read",
+  "zip": "app-paket/pixelfc-0.4.3.zip",
+  "sha256": "08a89e7f8599ff5ddb7336552cac8a5a90ebfb56ca8a0d9a63d425d01dda7acb"
 }
