@@ -1,6 +1,6 @@
 {
-  "version": "1.1.4",
-  "title": "The guide no longer gets stuck behind a rare case",
-  "zip": "app-paket/hospital-1.1.4.zip",
-  "sha256": "bad655e9c3ab0797f2858125cf66e16222fc7e0cd4446a5ded2c6130e484358a"
+  "version": "1.1.5",
+  "title": "Text with fi and fl is easier to read",
+  "zip": "app-paket/hospital-1.1.5.zip",
+  "sha256": "9b5f528f58a034a105d54d3e81a200ff9a7c78220c24d3b6817312838b92c1b9"
 }
