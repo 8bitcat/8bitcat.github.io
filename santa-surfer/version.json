@@ -1,6 +1,6 @@
 {
-  "version": "0.15.5",
-  "title": "A clearer guide and easier buttons",
-  "zip": "app-paket/santasurfer-0.15.5.zip",
-  "sha256": "95af3ac62ab3e588d219554fab12966c0f372ed62f47a7d58be2bf7974ec91d1"
+  "version": "0.15.6",
+  "title": "A new loading screen with Santa in his sled shows how far the game has loaded",
+  "zip": "app-paket/santasurfer-0.15.6.zip",
+  "sha256": "154dc75297ede01af86f03664eed6a886ec7ee818057221471e72e0e36ade333"
 }
