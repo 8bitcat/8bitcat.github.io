@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Integritet – Pixelcity och Snabbfilen</title>
+<style>
+  @font-face { font-family: "Pixelstad"; src: url("assets/fonts/pixelstad.otf") format("opentype"); font-display: swap; }
+  :root { --bg: #1c1a22; --paper: #f4f1ea; --ink: #17151a; --red: #a31d24; --muted: #5f5868; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; padding: 24px 16px 48px; }
+  main { max-width: 760px; margin: 0 auto; background: var(--paper); border: 3px solid #000; box-shadow: 6px 6px 0 #000; }
+  header { background: var(--red); color: #fff; padding: 14px 20px; border-bottom: 3px solid #6a1218; }
+  h1, h2 { font-family: "Pixelstad", ui-monospace, monospace; font-weight: 400; line-height: 1.1; }
+  h1 { margin: 0; font-size: 36px; text-shadow: 3px 3px 0 #6a1218; }
+  header p { margin: 6px 0 0; color: #f6d2c8; }
+  article { padding: 8px 20px 20px; }
+  h2 { font-size: 24px; margin: 26px 0 6px; color: var(--red); }
+  p, li { max-width: 68ch; }
+  a { color: var(--red); }
+  .en { border-top: 3px dashed var(--ink); margin-top: 28px; }
+  small { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <header><h1>Integritet</h1><p>Pixelcity (iPhone/iPad) och Snabbfilen (webben) · gäller från 13 oktober 2026, uppdaterad 19 december 2026</p></header>
+  <article>
+    <p>Pixelcity och Snabbfilen är samma spel: ett livsspel i pixelgrafik som görs av Carl Palsson (8bitcat) som ett familjeprojekt. Kort sagt: <b>spelet har inga konton, ingen reklam och ingen spårning.</b> Spelet skickar anonym användningsstatistik till vår egen server (se nedan). Utöver den sparas hos oss bara det som behövs för notiserna till vänner och KBK-laget, och önskemål som du själv skickar in – och bara om du själv använder dem.</p>
+
+    <h2>Det som sparas på din enhet</h2>
+    <p>Ditt spel – figuren, pengarna, hemmet, inställningarna och listan över spelare du har blockerat – sparas bara i appen eller webbläsaren på din egen enhet. Det skickas aldrig till oss. Tar du bort appen (eller rensar webbläsarens data) försvinner allt.</p>
+
+    <h2>Anonym statistik</h2>
+    <p>Spelet skickar anonym användningsstatistik (ett slumpat id, vilka dagar spelet används och vilka steg i spelet som nås) till vår egen server för att förbättra spelet. Inget kopplas till dig. Det slumpade id:t skapas i spelet och är inte Apples id eller något reklam-id, och vi sparar inget namn, ingen position och ingen IP-adress. Med id:t följer spelets version, om det är appen eller webben, och språket. Servern (stats.8bitcat.io) körs hos Cloudflare och uppgifterna lämnas aldrig ut. Rensar du appens eller webbläsarens data får spelet ett nytt id.</p>
+
+    <h2>När du spelar med andra</h2>
+    <p>Spelet har en öppen stad där alla som spelar samtidigt kan mötas. Då skickas din figurs namn och utseende, var du är i spelet, det du skriver i chatten och vilka uttryckssymboler du använder direkt till de andra spelarna – i realtid, medan ni spelar. Vi sparar inget av det.</p>
+    <p>För att spelarna ska hitta varandra används den öppna tjänsten PeerJS (peerjs.com), och Googles STUN-servrar hjälper enheterna att få kontakt. De ser tekniska uppgifter om anslutningen, som din IP-adress, men inte vad du skriver eller säger.</p>
+    <p>Fula ord i namn och chatt byts automatiskt mot ***. Du kan blockera en spelare – då ser och hör du inte hen längre – och anmäla den som är elak.</p>
+
+    <h2>Notiser när en vän eller lagkompis börjar spela</h2>
+    <p>Det här sparas också hos oss – men bara om du själv använder det:</p>
+    <ul>
+      <li><b>Vänner:</b> när du och en annan spelare blir vänner i spelet sparas ett slumpat vän-id för din figur, figurens namn och dina vänners vän-id:n på vår notisserver. Då kan vännerna få en hälsning när du börjar spela – men bara den som också har dig som vän.</li>
+      <li><b>Vänskapspresenter och statyn:</b> en present du skickar till en vän sparas hos oss tills vännen har öppnat den. Varje vecka räknas hur många vänskapspresenter du har skickat, tillsammans med din figurs namn och utseende. Den som skickat flest får en staty i spelets park i en vecka – den ser alla som spelar. Räkningen raderas efter två veckor.</li>
+      <li><b>SMS till vänner:</b> ett SMS du skickar till en vän i spelet (högst 120 tecken) sparas hos oss tills vännens spel har hämtat det, högst 14 dagar, och raderas sedan. Bara vänner kan skriva till varandra. Länkar, e-postadresser och telefonnummer tas bort och fula ord filtreras. Hur många SMS du har skickat i dag räknas (för att stoppa spam) och raderas efter två dagar. Samtalen sparas sedan bara på er egna enheter.</li>
+      <li><b>KBK-laget:</b> stämmer du av dig som spelare i Kungsladugårds BK sparas ditt förnamn och ditt nummer på samma sätt, så att laget kan få en notis.</li>
+      <li><b>Pushnotiser (bara i appen):</b> säger du ja till notiser sparas telefonens pushkod, som Apple behöver för att leverera notisen. Notiserna skickas via Apples pushtjänst.</li>
+    </ul>
+    <p>Notisservern körs hos Cloudflare. Uppgifterna används bara till de här notiserna och lämnas aldrig ut. Tar du bort en vän försvinner ni från varandras listor, och "Inte jag – ta bort" i KBK-appen tar bort telefonen från laget. Vill du att vi raderar allt som rör dig: mejla <a href="mailto:hello@8bitcat.io">hello@8bitcat.io</a>.</p>
+
+    <h2>Önskemål</h2>
+    <p>Under knappen 💌 Önskemål på första sidan kan du skicka in en idé till spelet. Då sparas texten (högst 280 tecken), ett smeknamn om du skriver ett, spelets språk och ett slumpat id som spelet skapar. Id:t är samma sorts id som statistiken använder, så det går inte att koppla till dig. Uppgifterna sparas på Pixelcitys notisserver hos Cloudflare. Allt läses igenom innan något syns för andra spelare. Texten kan kortas eller skrivas om, och den som är elak eller avslöjar något personligt visas aldrig. Godkända önskemål syns i kön med smeknamnet, och andra kan ge dem hjärtan (då sparas ett hjärta per id). Ett önskemål sparas så länge det står i kön. Det som inte godkänns raderas efter två veckor. Vill du att ditt önskemål raderas: mejla <a href="mailto:hello@8bitcat.io">hello@8bitcat.io</a> och skriv vad det gällde.</p>
+    <p>I appen kan ett önskemål få ett silver-, guld- eller diamanthjärta, som köps via Apple. Då skickas Apples kvitto för köpet (köpets nummer, vilken vara och när) till samma server, tillsammans med önskemålet och det slumpade id:t. Kvittot kontrolleras, så att varje köp räknas en gång. Betalningen och kortuppgifterna sköter Apple, och de når aldrig spelet.</p>
+
+    <h2>Mikrofonen och röstchatten</h2>
+    <p>Mikrofonen används bara om du själv slår på röstchatten. Då går ljudet direkt till spelarna som står nära dig i spelet eller är med i samma röstgrupp. Inget spelas in och inget sparas.</p>
+
+    <h2>Anmälningar</h2>
+    <p>När du anmäler en spelare öppnas din e-post med ett färdigt meddelande till <a href="mailto:hello@8bitcat.io">hello@8bitcat.io</a>: vem det gäller, varför och vad hen skrev senast. Vi använder det bara för att hantera anmälan och raderar det när ärendet är klart.</p>
+
+    <h2>Uppdateringar</h2>
+    <p>Appen hämtar nya versioner av spelet från GitHub (github.com och github.io), där spelet ligger. Som vid alla vanliga hämtningar på nätet ser GitHub din IP-adress.</p>
+
+    <h2>Barn</h2>
+    <p>Spelet är gjort för hela familjen. Det behövs inga personuppgifter för att spela. Använd gärna ett påhittat namn på figuren och ett smeknamn i önskemålen, och be en vuxen om hjälp innan du slår på röstchatten.</p>
+
+    <h2>Frågor</h2>
+    <p>Mejla <a href="mailto:hello@8bitcat.io">hello@8bitcat.io</a>. Allt annat än notisuppgifterna och den anonyma statistiken ovan ligger bara på din enhet – där finns inget att plocka fram eller radera hos oss.</p>
+
+    <div class="en">
+      <h2>In English</h2>
+      <p>Pixelcity (iOS) and Snabbfilen (web) are the same pixel-art life game, made by Carl Palsson (8bitcat). There are no accounts, no ads and no tracking. The game sends anonymous usage statistics (a random ID, which days the game is used and which steps in the game are reached, plus the game version, app or web, and language) to our own server at Cloudflare to improve the game. Nothing is linked to you: the ID is created by the game, it is not an Apple or advertising ID, and no name, location or IP address is stored. Your game is saved only on your own device. Apart from the statistics, the only data we store is what notifications need, and only if you use them: when you become friends in the game, a random friend ID for your character, its name and your friends' IDs; friendship presents you send, until your friend opens them, and a weekly count of them together with your character's name and look (whoever sends the most gets a statue in the game's park for a week, visible to all players; the count is deleted after two weeks); text messages (SMS) you send to a friend in the game (at most 120 characters, friends only, with links, e-mail addresses and phone numbers removed and bad words filtered), until your friend's game has fetched them and at most 14 days, plus a daily count of them (against spam) that is deleted after two days; if you confirm yourself as a Kungsladugårds BK player, your first name and shirt number; and in the app, if you allow notifications, your phone's push token. This is kept on our notification server at Cloudflare, sent through Apple's push service, used only for these notifications and never shared. Removing a friend removes you from each other's lists; e-mail us to have everything about you deleted. When you play online, your character's name and look, your position in the game, your chat messages and (only if you turn on voice chat) your voice are sent directly to the other players in real time and are not stored by us. The open PeerJS service and Google STUN servers are used to connect players and can see technical connection data such as your IP address. Bad words are filtered, and you can block and report other players. Reports are sent by your own e-mail app to hello@8bitcat.io and are deleted once handled. Wishes you send with the 💌 Wishes button (the text, at most 280 characters, an optional nickname, the game language and a random ID created by the game) are stored on the same server and read before anything is shown to other players; approved wishes are shown in the queue with the nickname and can get hearts, and wishes that are not approved are deleted after two weeks. If you buy a silver, gold or diamond heart for a wish in the app, Apple's receipt for that purchase (its number, product and time) is sent to the same server with the wish and the random ID, so each purchase counts once; payment and card details stay with Apple. E-mail us to have your wish deleted. The app downloads game updates from GitHub. Questions: <a href="mailto:hello@8bitcat.io">hello@8bitcat.io</a>.</p>
+    </div>
+    <p><small><a href="support.html">Support</a> · <a href="./">Spela Snabbfilen i webbläsaren</a></small></p>
+  </article>
+</main>
+</body>
+</html>
