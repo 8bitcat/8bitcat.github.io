@@ -1,1 +1,6 @@
-{ "version": "1.0.0", "title": "", "zip": "", "sha256": "" }
+{
+  "version": "1.0.1",
+  "title": "Nya platsen fjället, helgfinalen, tydligare mål och knappar som alltid svarar",
+  "zip": "app-paket/rampcity-1.0.1.zip",
+  "sha256": "1f16e055894f5fc511b10b7d74f6778833190b51138170a9242f811d5ff28044"
+}
