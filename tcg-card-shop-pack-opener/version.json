@@ -1,6 +1,6 @@
 {
-  "version": "1.0.8",
-  "title": "Every tap on a button now counts",
-  "zip": "app-paket/tcgcardshop-1.0.8.zip",
-  "sha256": "9183f3958819c7febe3064e34e73fb5e3dac4a01f64ce52dddd3a2c1aa16e187"
+  "version": "1.0.9",
+  "title": "A new loading screen with a progress bar",
+  "zip": "app-paket/tcgcardshop-1.0.9.zip",
+  "sha256": "66233e17284f67f7c33f3de44c91819fecaa8a98389f54c217df53fbda5cd967"
 }
