@@ -1,6 +1,6 @@
 {
-  "version": "0.10.6",
-  "title": "Buttons now react to every tap, even when the menu is updating.",
-  "zip": "app-paket/kurvkungen-0.10.6.zip",
-  "sha256": "f105030b8aee7afd3cb5ff13ef38fa8027c3e15245fb63d228a5c31eb7f4438b"
+  "version": "0.10.7",
+  "title": "A new loading screen with a progress bar",
+  "zip": "app-paket/kurvkungen-0.10.7.zip",
+  "sha256": "866eb3f2c1ce8cd1524a2339fe515b748501cf78f8daf12fd2b6c8ae40e1754e"
 }
