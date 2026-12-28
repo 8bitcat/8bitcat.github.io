@@ -1,6 +1,6 @@
 {
-  "version": "1.1.6",
-  "title": "A new loading screen with a progress bar",
-  "zip": "app-paket/sudsbury-1.1.6.zip",
-  "sha256": "0582211ae42280c9a173e00ad1446a855e4a3ee99a4c8d52c0bfaa47de62628f"
+  "version": "1.1.7",
+  "title": "New sound effects for scrubbing, dusting, tidying and more",
+  "zip": "app-paket/sudsbury-1.1.7.zip",
+  "sha256": "b193f61ccecb9c5ff5b3237b41926a43229db4f89b38f78a6c88a4c67a8d5efe"
 }
