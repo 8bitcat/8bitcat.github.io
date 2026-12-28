@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "title": "Dräkter och passet med stege",
-  "zip": "app-paket/pebblepond-1.2.0.zip",
-  "sha256": "fd015a5a38bf80609105ab361fca37b33742b7e1b7eadc60f42528b123928eb0"
+  "version": "1.2.3",
+  "title": "Ny grafik, stjärnor öppnar dammarna, nya dräkter och laddningsskärm",
+  "zip": "app-paket/pebblepond-1.2.3.zip",
+  "sha256": "b68c0d454f84052590f6b67ff5dadb46e6a8edc08e61d34a7aff9011c96a5d56"
 }
