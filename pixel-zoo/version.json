@@ -1,6 +1,6 @@
 {
-  "version": "1.0.36",
-  "title": "A clearer guide",
-  "zip": "app-paket/pixelzoo-1.0.36.zip",
-  "sha256": "f21f39412e00c888a714614252d19b5121dc6f79c313aa58fc1b5c1323ad9ce1"
+  "version": "1.0.37",
+  "title": "A new loading screen with a progress bar",
+  "zip": "app-paket/pixelzoo-1.0.37.zip",
+  "sha256": "70609adc94cea5d11f5aa66c97a7c65a1b2babf3a053c0bdcb2f93fd444a9447"
 }
