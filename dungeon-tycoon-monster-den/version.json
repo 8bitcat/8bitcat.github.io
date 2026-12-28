@@ -1,1 +1,6 @@
-{ "version": "1.0.0", "title": "", "zip": "", "sha256": "" }
+{
+  "version": "1.0.1",
+  "title": "New dens, a new rule every week and winter guests",
+  "zip": "app-paket/monsterden-1.0.1.zip",
+  "sha256": "a88de7c3515d3034c140cbaea28c6a59a05f463409432187f981c25937e2d260"
+}
