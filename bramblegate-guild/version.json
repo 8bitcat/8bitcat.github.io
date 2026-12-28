@@ -1,6 +1,6 @@
 {
-  "version": "1.3.4",
-  "title": "Every tap on a button now counts",
-  "zip": "app-paket/bramblegate-1.3.4.zip",
-  "sha256": "d51f51e20b965e42191c2750f6c2961f6ea48add732b233b13b03274f60dd297"
+  "version": "1.3.5",
+  "title": "A new loading screen with a progress bar",
+  "zip": "app-paket/bramblegate-1.3.5.zip",
+  "sha256": "d0af17c157141d6d74672968432b1a5d4f7646e4ada7daa3d726b3aa8b56614a"
 }
