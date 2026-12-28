@@ -1,6 +1,6 @@
 {
-  "version": "1.1.4",
-  "title": "Longer messages are now shown in full",
-  "zip": "app-paket/roaddiner-1.1.4.zip",
-  "sha256": "1ab61c5de321115584af30c8cb0dacc94070bd759b3f305f90253ac3ff6d7b5c"
+  "version": "1.1.5",
+  "title": "A new loading screen with a progress bar",
+  "zip": "app-paket/roaddiner-1.1.5.zip",
+  "sha256": "d29fcc066bf82853ba996790b84d8f0581d081a6ad6c6b91716cf9d4f4dacdb3"
 }
