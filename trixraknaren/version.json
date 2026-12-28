@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2",
-  "title": "Lag och topplistor",
+  "version": "1.0.3",
+  "title": "Topplistan klarar dåligt nät",
   "minApp": "1.0",
-  "zip": "paket/trix-1.0.2.zip",
-  "sha256": "2de7755a950b6fae86dd8180946d1d98ac290b713f09504d815373666f205337"
+  "zip": "paket/trix-1.0.3.zip",
+  "sha256": "811f598ac89dd7f4e1822117e40d1d734ae7d924a583100ddef4fbb2a6383331"
 }
