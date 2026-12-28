@@ -1,0 +1,14 @@
+{
+  "id": "tidbitty",
+  "bundle": "io.eightbitcat.tidbitty",
+  "appid": "6853351003",
+  "kort": "Tidbitty",
+  "namn": "Tidbitty: ADHD Cleaning",
+  "sku": "io.eightbitcat.tidbitty.plus",
+  "pris": 4.99,
+  "kategorier": [
+    "PRODUCTIVITY",
+    "LIFESTYLE"
+  ],
+  "halsa": false
+}
