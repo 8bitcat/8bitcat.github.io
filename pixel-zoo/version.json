@@ -1,6 +1,6 @@
 {
-  "version": "1.0.37",
-  "title": "A new loading screen with a progress bar",
-  "zip": "app-paket/pixelzoo-1.0.37.zip",
-  "sha256": "70609adc94cea5d11f5aa66c97a7c65a1b2babf3a053c0bdcb2f93fd444a9447"
+  "version": "1.0.38",
+  "title": "Clearer guide and safer welcome-back coins",
+  "zip": "app-paket/pixelzoo-1.0.38.zip",
+  "sha256": "c2c0cad69323d4ff075b988c2f238bf79e38bc3d3b62d323d6ec7d0d393ca263"
 }
