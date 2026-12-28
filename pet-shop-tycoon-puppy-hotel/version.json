@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
-  "title": "Buttons now react to every tap, even when the menu is updating.",
-  "zip": "app-paket/hotel-1.0.4.zip",
-  "sha256": "335fb3f6e30711b8ada234000dcd561f4de7150971a4689d5d8937ce338f22c6"
+  "version": "1.0.5",
+  "title": "A new loading screen and buttons that tell you why they wait",
+  "zip": "app-paket/hotel-1.0.5.zip",
+  "sha256": "5578c0e43b7327aa39f6ceb1df791973f66cd6bdece8b6be840d0842447edaf7"
 }
