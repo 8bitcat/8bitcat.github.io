@@ -1,0 +1,14 @@
+{
+  "id": "cartnap",
+  "bundle": "io.eightbitcat.cartnap",
+  "appid": "6853350619",
+  "kort": "Cartnap",
+  "namn": "Cartnap: No Spend Challenge",
+  "sku": "io.eightbitcat.cartnap.plus",
+  "pris": 4.99,
+  "kategorier": [
+    "FINANCE",
+    "LIFESTYLE"
+  ],
+  "halsa": false
+}
