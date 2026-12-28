@@ -1,6 +1,6 @@
 {
-  "version": "1.1.1",
-  "title": "Safer taps and a guide that picks up where you left off",
-  "zip": "app-paket/parkering-1.1.1.zip",
-  "sha256": "b3717687f9dd55a57ba933816239b9bdde226af685e675179cb427cdd47003ad"
+  "version": "1.1.2",
+  "title": "A new loading screen and buttons that tell you why they wait",
+  "zip": "app-paket/parkering-1.1.2.zip",
+  "sha256": "500a5d753aa6f7ec5c57c4a21c313b82c9069830b969ea2e29823cd189110250"
 }
