@@ -1,6 +1,6 @@
 {
-  "version": "1.1.7",
-  "title": "New sound effects for scrubbing, dusting, tidying and more",
-  "zip": "app-paket/sudsbury-1.1.7.zip",
-  "sha256": "b193f61ccecb9c5ff5b3237b41926a43229db4f89b38f78a6c88a4c67a8d5efe"
+  "version": "1.1.8",
+  "title": "The guide no longer loses you when you tap the dimmed tabs",
+  "zip": "app-paket/sudsbury-1.1.8.zip",
+  "sha256": "5f497883feea80e52a4a9040b7b5a1271169cb36d02c442771d14f5207bdd2c9"
 }
