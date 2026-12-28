@@ -1,7 +1,7 @@
 {
-  "version": "1.2.4",
-  "title": "Text with fi and fl is easier to read",
-  "zip": "app-paket/kilnhollow-1.2.4.zip",
-  "sha256": "c946005d89dad0d6ac99c577d57b38958f4bddd67fde7638bd5362e7164b90eb",
+  "version": "1.2.5",
+  "title": "A new loading screen with a progress bar",
+  "zip": "app-paket/kilnhollow-1.2.5.zip",
+  "sha256": "31604ac59b6db6441989f4ce93fb9f9e2f40b87e32cbe7dc9bdb6812e136d9fc",
   "minApp": "1.0.0"
 }
