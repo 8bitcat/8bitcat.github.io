@@ -1,6 +1,6 @@
 {
-  "version": "1.1.4",
-  "title": "Text with fi and fl is easier to read",
-  "zip": "app-paket/ranch-1.1.4.zip",
-  "sha256": "b849293494727eb3fd58f1dc45210bfaa079ff41eacdad4c5a56214d497bf574"
+  "version": "1.1.5",
+  "title": "A new loading screen with a progress bar",
+  "zip": "app-paket/ranch-1.1.5.zip",
+  "sha256": "2f48f7ef0b0461019b180fe849d4c3be1feb8a164c30e368635985152e11a1a5"
 }
