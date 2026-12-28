@@ -1,6 +1,6 @@
 {
-  "version": "1.0.23",
-  "title": "A new loading screen with a progress bar",
-  "zip": "app-paket/raingutter-1.0.23.zip",
-  "sha256": "102a3d96a6001f630a6639b19b85cdcaaa46a6792a7fe12877ae55abcb7eccef"
+  "version": "1.0.24",
+  "title": "Real sounds for rain, gutters and blooms",
+  "zip": "app-paket/raingutter-1.0.24.zip",
+  "sha256": "5cd0b8f398daede0dbf858fec43ac57d30781d423a45023f6f36fc19d7600468"
 }
