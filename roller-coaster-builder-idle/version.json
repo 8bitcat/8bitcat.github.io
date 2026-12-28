@@ -1,6 +1,6 @@
 {
-  "version": "1.1.1",
-  "title": "Every tap on a button now counts",
-  "zip": "app-paket/coaster-1.1.1.zip",
-  "sha256": "ff620e85d34f6e4e79b5a58860218bf64988e00999127159aa6ee53cb5d1cbdf"
+  "version": "1.1.2",
+  "title": "A new loading screen with a progress bar",
+  "zip": "app-paket/coaster-1.1.2.zip",
+  "sha256": "d961a8509f52e908cd53de58b1f6698e1e5fec415bc8f4edd327a44b880f78b1"
 }
