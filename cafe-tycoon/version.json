@@ -1,6 +1,6 @@
 {
-  "version": "1.4.2",
-  "title": "Buttons now react to every tap, even when the menu is updating.",
-  "zip": "app-paket/cafetycoon-1.4.2.zip",
-  "sha256": "0ef4c1ef2d98c7cb2268c7d58f22a924129dcdf3bf6bea91f09c0891c54f4716"
+  "version": "1.4.3",
+  "title": "A new loading screen with a progress bar",
+  "zip": "app-paket/cafetycoon-1.4.3.zip",
+  "sha256": "bfa6db8babe1dd1cce558adab27e1e18007b63a878bd1c424daa223d04ecb527"
 }
