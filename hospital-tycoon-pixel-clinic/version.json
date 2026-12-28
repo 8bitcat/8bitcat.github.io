@@ -1,6 +1,6 @@
 {
-  "version": "1.1.5",
-  "title": "Text with fi and fl is easier to read",
-  "zip": "app-paket/hospital-1.1.5.zip",
-  "sha256": "9b5f528f58a034a105d54d3e81a200ff9a7c78220c24d3b6817312838b92c1b9"
+  "version": "1.1.6",
+  "title": "A new loading screen with a progress bar",
+  "zip": "app-paket/hospital-1.1.6.zip",
+  "sha256": "3c2bb794cb0938149eb843561897231cb00254676e4fe5677dd7c024f4a7980e"
 }
