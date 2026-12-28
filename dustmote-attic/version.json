@@ -1,6 +1,6 @@
 {
-  "version": "1.5.4",
-  "title": "Every tap on a button now counts",
-  "zip": "app-paket/dustmote-1.5.4.zip",
-  "sha256": "1322613884176f4b6119246d222b35613c1a7bf36dc81917efc76acb6602618a"
+  "version": "1.5.5",
+  "title": "A new loading screen with a progress bar",
+  "zip": "app-paket/dustmote-1.5.5.zip",
+  "sha256": "af41ce0d472e75e0ad718b0a65af29cfea5bfbac90378f7c0275ab3a4b59dfdd"
 }
