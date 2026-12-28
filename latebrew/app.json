@@ -1,0 +1,14 @@
+{
+  "id": "latebrew",
+  "bundle": "io.eightbitcat.latebrew",
+  "appid": "6853350738",
+  "kort": "Latebrew",
+  "namn": "Latebrew: Caffeine Tracker",
+  "sku": "io.eightbitcat.latebrew.plus",
+  "pris": 4.99,
+  "kategorier": [
+    "HEALTH_AND_FITNESS",
+    "FOOD_AND_DRINK"
+  ],
+  "halsa": true
+}
