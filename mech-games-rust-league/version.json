@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "title": "Fyra robotar, veckans serie, dagens uppdrag, garaget och säsonger. Guiden och pausknappen rättade",
-  "zip": "app-paket/rustleague-1.0.1.zip",
-  "sha256": "176121c08c4d4671a191553b0e5bb8fd5bbdae7d99c82b2638851ca91277f359"
+  "version": "1.1.1",
+  "title": "Laddningsskärm med procent, och mätningen startar",
+  "zip": "app-paket/rustleague-1.1.1.zip",
+  "sha256": "6110e468f0b2efa21f9d18f5be93ba350a3e59e951720265ebd87ebfd69928af"
 }
