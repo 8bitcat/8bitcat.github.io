@@ -1,6 +1,6 @@
 {
-  "version": "1.7.5",
-  "title": "A clearer guide and easier buttons",
-  "zip": "app-paket/schooltycoon-1.7.5.zip",
-  "sha256": "30f06a056befd771794d63dcf66f4e21352c86e7dbfd18a3709575526b243779"
+  "version": "1.7.6",
+  "title": "A new loading screen with a progress bar",
+  "zip": "app-paket/schooltycoon-1.7.6.zip",
+  "sha256": "5d296da96153671390a80b7c9bce09257d5faeb74b80c418b02dae07d3efa34f"
 }
