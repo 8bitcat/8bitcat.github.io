@@ -1,6 +1,6 @@
 {
-  "version": "0.10.2",
-  "title": "Buttons now react to every tap, even when the menu is updating.",
-  "zip": "app-paket/toytycoon-0.10.2.zip",
-  "sha256": "d8912d3387955b4098651f59d03c806a218f1fb10055ac747a8fd647bc2d868b"
+  "version": "0.10.3",
+  "title": "A new loading screen with a progress bar",
+  "zip": "app-paket/toytycoon-0.10.3.zip",
+  "sha256": "dfd5968e8ebcb485e3cd7e04e2b69bd8b2c7c18167864ee46717506e4d4fee08"
 }
