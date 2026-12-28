@@ -1,6 +1,6 @@
 {
-  "version": "1.3.7",
-  "title": "Every tap on a button now counts",
-  "zip": "app-paket/beaconbeat-1.3.7.zip",
-  "sha256": "9509085b42bb00c7485097fbe3e0a045203397448bcd950a74e207072cdc8c03"
+  "version": "1.3.8",
+  "title": "A new loading screen with a progress bar",
+  "zip": "app-paket/beaconbeat-1.3.8.zip",
+  "sha256": "408eef420a2b07b15ed43bff2076c4bf2cca45d3603671dd0d0c5c00e821856f"
 }
