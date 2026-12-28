@@ -1,6 +1,6 @@
 {
-  "version": "1.1.5",
-  "title": "Tap the list to repair broken things",
-  "zip": "app-paket/sudsbury-1.1.5.zip",
-  "sha256": "48275e71efdd99565e906b8f122a7de3d29d755d3c071221b8fea33bc6250f19"
+  "version": "1.1.6",
+  "title": "A new loading screen with a progress bar",
+  "zip": "app-paket/sudsbury-1.1.6.zip",
+  "sha256": "0582211ae42280c9a173e00ad1446a855e4a3ee99a4c8d52c0bfaa47de62628f"
 }
