@@ -1,6 +1,6 @@
 {
-  "version": "1.0.11",
-  "title": "Laga hålen ett i taget, bygg byn bit för bit och få mer för varje runda",
-  "zip": "app-paket/pines-1.0.11.zip",
-  "sha256": "6d1b6363a16b6152df465bfe2cc92809cc522a0e11cd51e7bd9c4ca3e1106987"
+  "version": "1.0.12",
+  "title": "A new loading screen with a progress bar",
+  "zip": "app-paket/pines-1.0.12.zip",
+  "sha256": "1e531dac5f18e53fe8239d0ae42bb8d09f3379506a4b46a933a11c152123dc1c"
 }
