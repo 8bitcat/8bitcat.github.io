@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
-  "title": "Provuppdatering",
+  "version": "1.0.2",
+  "title": "Lag och topplistor",
   "minApp": "1.0",
-  "zip": "paket/trix-1.0.1.zip",
-  "sha256": "7a0d9513bf7e91b3503622c92c50e3eba853605169e4fa9d40d0b8586d3f1fe8"
+  "zip": "paket/trix-1.0.2.zip",
+  "sha256": "2de7755a950b6fae86dd8180946d1d98ac290b713f09504d815373666f205337"
 }
