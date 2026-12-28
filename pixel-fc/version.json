@@ -1,6 +1,6 @@
 {
-  "version": "0.4.3",
-  "title": "Text with fi and fl is easier to read",
-  "zip": "app-paket/pixelfc-0.4.3.zip",
-  "sha256": "08a89e7f8599ff5ddb7336552cac8a5a90ebfb56ca8a0d9a63d425d01dda7acb"
+  "version": "0.4.4",
+  "title": "A new loading screen with a progress bar",
+  "zip": "app-paket/pixelfc-0.4.4.zip",
+  "sha256": "80f6edc249486254aa364aa607441db090c331fe9ac871f19953527a2130b8f8"
 }
