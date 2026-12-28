@@ -1,6 +1,6 @@
 {
-  "version": "1.1.2",
-  "title": "The styled guide, menus and tabs are back, plus a new loading screen",
-  "zip": "app-paket/studio-1.1.2.zip",
-  "sha256": "f76ddd66f846fa7a311fa4bf65334b2a80602af53f178ef0db43fcfef4e0870b"
+  "version": "1.1.3",
+  "title": "A clearer guide that never gets stuck, and coins that always add up",
+  "zip": "app-paket/studio-1.1.3.zip",
+  "sha256": "69ccb9752fb524969a1f9ed58bd65054e248cf281c0db817b43f871741943e46"
 }
