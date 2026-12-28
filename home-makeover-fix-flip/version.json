@@ -1,6 +1,6 @@
 {
-  "version": "1.0.7",
-  "title": "A quick extra tap can no longer lock the guide",
-  "zip": "app-paket/makeover-1.0.7.zip",
-  "sha256": "ee6a5418c5ecac8f881b10d9fe102bca1c80627c24e3e30c08186fc803572711"
+  "version": "1.0.8",
+  "title": "A much clearer guide, late purchases never lock a house, and a new loading screen",
+  "zip": "app-paket/makeover-1.0.8.zip",
+  "sha256": "dc7a3d642ad33e2bea46b52cf10070a8bad84589f517cf9497a23d4bd7718b7e"
 }
