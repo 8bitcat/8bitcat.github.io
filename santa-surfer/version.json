@@ -1,6 +1,6 @@
 {
-  "version": "0.15.6",
-  "title": "A new loading screen with Santa in his sled shows how far the game has loaded",
-  "zip": "app-paket/santasurfer-0.15.6.zip",
-  "sha256": "154dc75297ede01af86f03664eed6a886ec7ee818057221471e72e0e36ade333"
+  "version": "0.15.7",
+  "title": "New sounds in the Aurora Glacier",
+  "zip": "app-paket/santasurfer-0.15.7.zip",
+  "sha256": "6a23cd7c10de5d22e335936f72374179eceb64165ce7aa224b71973ea062109d"
 }
