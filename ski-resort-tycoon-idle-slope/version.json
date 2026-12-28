@@ -1,6 +1,6 @@
 {
-  "version": "1.2.1",
-  "title": "Lugnare takt på nya berg, gäster öppnar nästa backe och bonusen nollas aldrig",
-  "zip": "app-paket/skiresort-1.2.1.zip",
-  "sha256": "14d66c7391482f4451992f8a2b39fb0b08d4f15f269fac6bd94de4b826903b6b"
+  "version": "1.2.2",
+  "title": "A new loading screen, and your resort now always earns while you are away",
+  "zip": "app-paket/skiresort-1.2.2.zip",
+  "sha256": "cf42bcdb467308e6a7c6ff2d201a025e8306522a0a6949d01a298dea318a47e5"
 }
