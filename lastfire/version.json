@@ -1,7 +1,7 @@
 {
-  "version": "1.6.3",
-  "title": "A new loading screen with the troll shows how far the game has loaded",
+  "version": "1.6.4",
+  "title": "Camp always lets you back out, the fire meter is visible and the guide is clearer",
   "minApp": "1.6",
-  "zip": "https://github.com/8bitcat/8bitcat.github.io/releases/download/lastfire-1.6.3/lastfire-1.6.3.zip",
-  "sha256": "9b39a6bfe69926a3e1314d6bea362c6601748767bb5389c554ebf304f5b27ae5"
+  "zip": "https://github.com/8bitcat/8bitcat.github.io/releases/download/lastfire-1.6.4/lastfire-1.6.4.zip",
+  "sha256": "71999eb32e175a65b39407f7baaeaaca95e662da3408c4ad1d52c6d657319b02"
 }
