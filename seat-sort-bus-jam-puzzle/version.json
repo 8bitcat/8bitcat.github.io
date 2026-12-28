@@ -1,6 +1,6 @@
 {
-  "version": "1.1.4",
-  "title": "Every tap on a button now counts",
-  "zip": "app-paket/seatsort-1.1.4.zip",
-  "sha256": "d0d099bbb30e073a41320389d0870789f6f05c4717d9a7ca65ccce8afe86d05e"
+  "version": "1.1.5",
+  "title": "A new loading screen with a progress bar",
+  "zip": "app-paket/seatsort-1.1.5.zip",
+  "sha256": "e0796b1e6bb1f3cbfc5285add816839457b96b4d5cac522a91b0a9627fb576d0"
 }
