@@ -1,6 +1,6 @@
 {
-  "version": "1.0.8",
-  "title": "Every tap on a button now counts",
-  "zip": "app-paket/rollbrook-1.0.8.zip",
-  "sha256": "898d498b28142ba6d6a5ed6a4919d00756953a127b2736da5f228cb7b7b9ce9e"
+  "version": "1.0.9",
+  "title": "A new loading screen with a progress bar",
+  "zip": "app-paket/rollbrook-1.0.9.zip",
+  "sha256": "dae146481fb06d57eca38319f1a233ed626125c0d28a5f8305287ff7758f32d7"
 }
