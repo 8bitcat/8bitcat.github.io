@@ -293,7 +293,7 @@
 })();
 
 </script>
-<script>window.__KODLADDAD = 3; window.I18N = window.I18N || {};
+<script>window.__KODLADDAD = 4; window.I18N = window.I18N || {};
 // Arabiska – Drömgården/Farm Dreams. Nyckeln = engelskan i koden (docs/SPRAK.md).
 I18N.ar = {
  "(copper)": "(نحاس)",
@@ -22418,7 +22418,7 @@ I18N.vi = {
 <script>
 /* självuppdateringen (src/sjalvupp.js): kör den nedladdade koden om den är nyare än den inbyggda */
 (function(){
-  window.__KOD = 3;
+  window.__KOD = 4;
   if(window.__KODLADDAD) return;
   try{
     var test = /^(127\.0\.0\.1|localhost)$/.test(location.hostname) && /[?&]kodtest=1/.test(location.search);
@@ -38629,6 +38629,11 @@ function uppdateraUI(){
   skylt.textContent = S.roll==='vard' ? t('Delad gård {kod} · Bönder: {n}', 'Shared farm {kod} · Farmers: {n}', { kod:S.kod, n })
     : S.gardNamn ? t('På {gard} · Bönder: {n}', 'At {gard} · Farmers: {n}', { gard:gNamn(S.gardNamn), n })
     : t('På {vard}s gård · Bönder: {n}', "At {vard}'s farm · Farmers: {n}", { vard:S.vardNamn, n });
+  // får skylten inte plats mellan klockan och knapparna (Fest, Gåvor, Guld, kr) flyttar den ner under raden
+  const st = document.getElementById('hStatus'), ho = document.getElementById('hHoger'); if(!st || !ho) return;
+  const a = st.getBoundingClientRect(), b = ho.getBoundingClientRect(), halv = skylt.offsetWidth/2 + 6, mitt = innerWidth/2;
+  const trangt = mitt - halv < a.right || mitt + halv > b.left;
+  skylt.style.top = trangt ? Math.round(Math.max(a.bottom, b.bottom) + 24) + 'px' : ''; // 24: knapparnas etiketter
 }
 setInterval(uppdateraUI, 400);
 

@@ -1,8 +1,8 @@
 {
-  "kod": 3,
-  "fil": "kod-3.html",
-  "sha256": "ba7a79f24b9ec4a3b8df9368c45141815c14bbf1e9e7ea8e1406ae71a9894b56",
+  "kod": 4,
+  "fil": "kod-4.html",
+  "sha256": "d76a9cb41b27a49019fc773a5070ad7663d550f2ac7cbf33c2b2af52e02f6f48",
   "minApp": "1.3",
-  "text": "Much smoother on older iPhones, uses less memory and is more stable, especially when you farm together.",
-  "tid": "2026-12-29T21:25:52.406Z"
+  "text": "Much smoother and more stable, and the farm sign no longer hides behind the buttons when you play together.",
+  "tid": "2026-12-29T21:39:54.176Z"
 }
