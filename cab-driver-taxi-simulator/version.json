@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "title": "Provkör lacker, tydligare trafikljus och fler animationer",
-  "zip": "app-paket/cabdriver-1.0.2.zip",
-  "sha256": "5a0492b86fb874dd399c58764825f86844b47e552f1c58f89f18e34e81c65cbd"
+  "version": "1.0.3",
+  "title": "Kvällsrusning, veckans uppdrag, guldstjärnor och förarna i trafiken",
+  "zip": "app-paket/cabdriver-1.0.3.zip",
+  "sha256": "172dbfbaae3909cb628d6b66724bcd2c3f21aee3693b9a483870e5366d6f0169"
 }
