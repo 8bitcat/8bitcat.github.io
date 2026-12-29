@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "title": "Provkör lacker, tydligare trafikljus och fler animationer",
-  "zip": "app-paket/cabdriver-1.0.0.zip",
-  "sha256": "6a4d91f58b33fc2c56ce2a79a7e66a99ed71de031a3b3e1d4c77fa4afe642412"
+  "zip": "app-paket/cabdriver-1.0.2.zip",
+  "sha256": "5a0492b86fb874dd399c58764825f86844b47e552f1c58f89f18e34e81c65cbd"
 }
