@@ -1,7 +1,7 @@
 {
-  "version": "1.0.3",
-  "title": "Topplistan klarar dåligt nät",
+  "version": "1.0.4",
+  "title": "Ändra en serie, och knutna skor räknas inte",
   "minApp": "1.0",
-  "zip": "paket/trix-1.0.3.zip",
-  "sha256": "811f598ac89dd7f4e1822117e40d1d734ae7d924a583100ddef4fbb2a6383331"
+  "zip": "paket/trix-1.0.4.zip",
+  "sha256": "d6ba3825a05b77c576fb7942ae2eaf494dcd4e8f6a2b93cfbc038057deb96f76"
 }
