@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0",
-  "title": "Shorter levels, more upgrades",
-  "zip": "app-paket/addconquer-1.4.0.zip",
-  "sha256": "456130f139d7a600daa1b626740cc1128f49a8e32180886b5ea7041466d593ae"
+  "version": "1.4.1",
+  "title": "New sounds, a loading screen and a clearer guide",
+  "zip": "app-paket/addconquer-1.4.1.zip",
+  "sha256": "abe25fd3f233b0f8434e5b9e6c0e028729d6eebc15697b60364421fbf845404f"
 }
