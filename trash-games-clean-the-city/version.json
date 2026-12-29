@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "title": "Cloudport airport, trailers, mastery years and season clean-ups",
-  "zip": "app-paket/trashgames-1.0.1.zip",
-  "sha256": "9eb300defda16c53cf3aa0687906c2c48739e75e634a0eb489a426cee9de9f26"
+  "version": "1.0.2",
+  "title": "Fix: driving to Maple Row while a helper carries a bin",
+  "zip": "app-paket/trashgames-1.0.2.zip",
+  "sha256": "5a6fd104dd35d752f8e2c4bc4b39cf3b13ec93a22cf6d769871126a59da7bf30"
 }
