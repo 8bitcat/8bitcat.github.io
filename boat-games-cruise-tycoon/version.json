@@ -1,1 +1,6 @@
-{ "version": "1.0.0", "title": "", "zip": "", "sha256": "" }
+{
+  "version": "1.0.2",
+  "title": "Trips ashore, regulars, weekly cruises and a new shop",
+  "zip": "app-paket/cruise-1.0.2.zip",
+  "sha256": "d249d33df86f61e588fa46d20a9bb30d20eaa473cc7d1c83b4f7ed1f3b17a9f6"
+}
