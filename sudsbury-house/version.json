@@ -1,6 +1,6 @@
 {
-  "version": "1.1.8",
-  "title": "The guide no longer loses you when you tap the dimmed tabs",
-  "zip": "app-paket/sudsbury-1.1.8.zip",
-  "sha256": "5f497883feea80e52a4a9040b7b5a1271169cb36d02c442771d14f5207bdd2c9"
+  "version": "1.1.9",
+  "title": "A helping hand in the guide, and the shop only lists what you get",
+  "zip": "app-paket/sudsbury-1.1.9.zip",
+  "sha256": "9b8cd94dfb914903e3cad831f48ac1f3d3ca74d4bb777741ca8fcac07c73c800"
 }
