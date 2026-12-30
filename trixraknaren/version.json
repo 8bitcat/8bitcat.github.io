@@ -1,7 +1,7 @@
 {
-  "version": "1.0.4",
-  "title": "Ändra en serie, och knutna skor räknas inte",
+  "version": "1.0.5",
+  "title": "Påminnelse, dela appen och fler appar",
   "minApp": "1.0",
-  "zip": "paket/trix-1.0.4.zip",
-  "sha256": "d6ba3825a05b77c576fb7942ae2eaf494dcd4e8f6a2b93cfbc038057deb96f76"
+  "zip": "paket/trix-1.0.5.zip",
+  "sha256": "fec7d8cf5dc7b3d5c5716077d9ec709de47db87317133e62afa1ea75eaee9e37"
 }
