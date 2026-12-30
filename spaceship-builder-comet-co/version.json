@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "title": "New worlds behind the Star Gate, missions on the ground and a guest world every month",
-  "zip": "app-paket/comet-1.0.1.zip",
-  "sha256": "a24ee72dfc482733ce2978d3965594f8af8089660f48b4a8a65cacd61cc4e52a"
+  "version": "1.0.2",
+  "title": "Smoother start with a loading screen, and every tap counts",
+  "zip": "app-paket/comet-1.0.2.zip",
+  "sha256": "8705852fd1924d801cd9ae7035fb99fb773d072b162722b486aea3cf82112a21"
 }
