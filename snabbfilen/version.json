@@ -1,7 +1,7 @@
 {
-  "version": "0.205.1",
-  "date": "2026-12-28",
-  "title": "Tydligare guide och större knappar",
+  "version": "0.206.0",
+  "date": "2026-12-31",
+  "title": "Löpbandet, foderautomaten och mer tid på jobben",
   "files": [
     "CHANGELOG.md",
     "assets/flerspel/6821125548.png",
@@ -27,6 +27,7 @@
     "assets/tidning/balkong.jpg",
     "assets/tidning/bilar.jpg",
     "assets/tidning/bjud.jpg",
+    "assets/tidning/foderautomat.jpg",
     "assets/tidning/folk-bank.jpg",
     "assets/tidning/folk-brollop.jpg",
     "assets/tidning/folk-djur.jpg",
@@ -42,6 +43,7 @@
     "assets/tidning/kockduellen.jpg",
     "assets/tidning/koket.jpg",
     "assets/tidning/lakare.jpg",
+    "assets/tidning/lopband.jpg",
     "assets/tidning/skolan.jpg",
     "assets/tidning/staden-bad.jpg",
     "assets/tidning/staden-bibliotek.jpg",
