@@ -1,6 +1,6 @@
 {
-  "version": "2.0.1",
-  "title": "Sjöodjuren slår med armarna, skeppen lutar när de sjunker, salva i stormningen och ett enklare varv",
-  "zip": "app-paket/piratecove-2.0.1.zip",
-  "sha256": "4b90e472709601e8aa2a8dea6842c6da62ff2195b4e918def5f30f43e3e905cf"
+  "version": "2.0.2",
+  "title": "Skattkartor, veckans byte, följeskepp, handelsrutter, uppdrag och besök hos vänner",
+  "zip": "app-paket/piratecove-2.0.2.zip",
+  "sha256": "886604f81be0fdb8ebdb58aa7b28ff1776c352beb9e76c0b22324b1f441e0b29"
 }
