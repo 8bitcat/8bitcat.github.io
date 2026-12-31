@@ -1,6 +1,6 @@
 {
-  "version": "1.2.7",
-  "title": "A new loading screen with a progress bar",
-  "zip": "app-paket/grocery-1.2.7.zip",
-  "sha256": "0ce46852b992bd7ad4c9c33d30d8af07e4c8585617dabbc44401ac4c9fbd9f66"
+  "version": "1.2.8",
+  "title": "Safer shelves, a clearer guide and no more freezes",
+  "zip": "app-paket/grocery-1.2.8.zip",
+  "sha256": "6328fd56ce60093c74fdfd3981b185f976ec67ecc73263a19075d1b869b0955d"
 }
