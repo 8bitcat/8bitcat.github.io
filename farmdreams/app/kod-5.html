@@ -293,7 +293,7 @@
 })();
 
 </script>
-<script>window.__KODLADDAD = 4; window.I18N = window.I18N || {};
+<script>window.__KODLADDAD = 5; window.I18N = window.I18N || {};
 // Arabiska – Drömgården/Farm Dreams. Nyckeln = engelskan i koden (docs/SPRAK.md).
 I18N.ar = {
  "(copper)": "(نحاس)",
@@ -22418,7 +22418,7 @@ I18N.vi = {
 <script>
 /* självuppdateringen (src/sjalvupp.js): kör den nedladdade koden om den är nyare än den inbyggda */
 (function(){
-  window.__KOD = 4;
+  window.__KOD = 5;
   if(window.__KODLADDAD) return;
   try{
     var test = /^(127\.0\.0\.1|localhost)$/.test(location.hostname) && /[?&]kodtest=1/.test(location.search);
@@ -27097,6 +27097,10 @@ I18N.vi = {
 })();
 
 </script>
+<script>
+// Gammal telefon (iPhone 6s/7/SE stannar på iOS 15): ljudet packas upp mindre (ljud.js) och figurerna får färre blad (figur.js).
+window.SVAG = (()=>{ const m = /(?:iPhone|iPad|iPod).*? OS (\d+)_/.exec(navigator.userAgent); return !!m && +m[1] < 16; })();
+</script>
 <script>/* figur.js */
 /* figur.js – bonden, byborna och handlaren i Drömgården, i spelets grova pixlar (Café tycoon-stil).
    Figuren ritas i en liten buffert (1 bildpunkt = 2×2 spelpixlar, ca 25 bildpunkter hög) och skalas ×2 med heltal.
@@ -27658,7 +27662,7 @@ function norm(def){if(def&&OKS.has(def))return def;if(def&&typeof def==='object'
   if(typeof d.n==='string')o.n=d.n;OKS.add(o);if(def&&typeof def==='object')OLD.set(def,o);return o;}
 
 // Bildrutorna ligger på gemensamma blad (ARK.Blad), ett set per utseende. Över MAXSIDOR blad (1 MB styck) släpps det utseende som inte setts på längst tid.
-const CACHE=new Map(),MAXSIDOR=24;let sidor=0;
+const CACHE=new Map(),MAXSIDOR=window.SVAG?12:24;let sidor=0;
 function slapp(key){const m=CACHE.get(key);sidor-=m.blad.sidor.length;m.blad.slapp();CACHE.delete(key);}
 function frame(look,anim,dir,fi,tier){const key=RADER.map(k=>look[k]).join(',');let m=CACHE.get(key);if(!m){m=new Map();m.blad=window.ARK.Blad();CACHE.set(key,m);}m.sist=performance.now();
   const k2=anim+'|'+dir+'|'+fi+'|'+tier;let f=m.get(k2);if(!f){const b=build(look,anim,dir,fi,tier),n=m.blad.sidor.length;f=m.blad.lagg(b.im);f.ox=b.ox;f.oy=b.oy;m.set(k2,f);sidor+=m.blad.sidor.length-n;
@@ -28445,7 +28449,7 @@ window.__SPEL = {}
 window.__VERSION = "1.3";
 
 </script>
-<script src="vendor/peerjs.min.js"></script>
+<script>if(!window.Capacitor && !/[?&]app=1/.test(location.search)) document.write('<script src="vendor/peerjs.min.js"><\/script>');</script>
 <style>
   @font-face{font-family:'Pix';src:url('fonts/PixelifySans.ttf') format('truetype');font-weight:400 700}
   html,body{margin:0;padding:0;height:100%;background:#1a2416;overflow:hidden;overscroll-behavior:none}
@@ -31672,23 +31676,28 @@ function draw(){
       ctx.drawImage(im, f.r[0], f.r[1], f.r[2], f.r[3], f.tx*TS-ox, f.ty*TS-oy, f.r[2]*2, f.r[3]*2);
   }
   // y-sorterade objekt
-  const actors = [];
+  // Bara det som syns ritas (iPhone 7, 31 dec): förr ritades gårdens alla träd, stenar och staket i varje bild. Marginalen täcker höga hus,
+  // skyltar och namn: ett föremål sticker upp från sin fotlinje (y), åt sidorna räknar varje typ med sin egen bredd. __UTANKLIPP: provet jämför.
+  const actors = [], allt = !!window.__UTANKLIPP, yMin = oy - 40, yMax = oy + VHV + 130, xMin = ox - 100, xMax = ox + VWV + 100;
+  const synsY = y=>allt || (y > yMin && y < yMax), syns = (tx, y)=>allt || (y > yMin && y < yMax && tx*TS > xMin && tx*TS < xMax);
   for(const p of players) actors.push({y:p.y+14, p}); // sortera på FOTLINJEN, inte mitten — annars hamnar man bakom objekt man står tryckt emot
   for(const hs of houses) actors.push({y:(hs.ty+hs.h)*TS-4, house:hs}); // alla hus y-sorterade
   actors.push({y:(CHEST.ty+1)*TS-4, chest:true});
-  for(const tr of trees) actors.push({y:(tr.ty+1)*TS-2, tree:tr});
-  for(const n of nodes) if(!n.brutet) actors.push({y:(n.ty+1)*TS-1, node:n});
+  for(const tr of trees) if(syns(tr.tx, (tr.ty+1)*TS-2)) actors.push({y:(tr.ty+1)*TS-2, tree:tr});
+  for(const n of nodes) if(!n.brutet && syns(n.tx, (n.ty+1)*TS)) actors.push({y:(n.ty+1)*TS-1, node:n});
   actors.push({y:(WELL.ty+2)*TS-1, well:true});
   for(const d of decorObjs) actors.push({y:(d.ty+d.fh)*TS-1, decor:d});
   if(subAktiv) for(const d of subDecor) actors.push({y:(d.ty+d.fh)*TS-1, decor:d}); // möbler i den aktiva sub-arean
   actors.push({y:(FORGE.ty+1)*TS-1, forge:true});
   actors.push({y:(ANVILP.ty+1)*TS-1, anvil:true});
   for(const cr of CRATES){ actors.push({y:(cr.ty+1)*TS-1, crate:cr}); actors.push({y:cr.ty*TS-1, sign:cr}); }
+  if(allt || oy + VHV > WORLD_H*TS){
   actors.push({y:(BED.ty+2)*TS-1, bed:true});
   actors.push({y:RY0*TS-1, hearth:true}); // all väggfast inredning i alla tre rummen
   actors.push({y:(TABLE.ty+1)*TS-1, table:true});
   actors.push({y:(RY0+1)*TS-1, piano:true});
   actors.push({y:(RY0+3)*TS-1, sofa:true});
+  }
   for(const s of slimes) actors.push({y:s.y+12, slime:s});
   for(const c of critters) actors.push({y:c.y+8, critter:c});
   for(const d of djur) if(!d.inne) actors.push({y:d.y+10, djurA:d});
@@ -31704,8 +31713,10 @@ function draw(){
   for(const c of cnodes) if(!c.dead || (cobjDefs[c.id] && cobjDefs[c.id].rest)) actors.push({y:(c.ty+c.fh)*TS-1, cnode:c});
   for(const s of shops) actors.push({y:(s.ty+7)*TS-4, shopA:s});
   // staketet y-sorteras med allt annat — annars ritas det tvärs igenom träd och spelare
-  for(const f of fences) actors.push({y:(f[1]+1)*TS, fence:f});
+  for(const f of fences) if(syns(f[0], (f[1]+1)*TS)) actors.push({y:(f[1]+1)*TS, fence:f});
   if(window.gardAktorer) window.gardAktorer(actors);
+  // gårdens egna aktörer (byggen, pynt, vagnen) med rymligare marginal: höga byggnader med skylt ovanför, plattor som börjar i sin övre kant
+  if(!allt){ let n = 0; for(const a of actors) if(a.p || (a.y > oy - 200 && a.y < oy + VHV + 420)) actors[n++] = a; actors.length = n; }
   actors.sort((a,b)=>a.y-b.y);
   for(const a of actors){
     if(a.house){
@@ -32638,7 +32649,19 @@ function drawAppTitle(){
     ctx.save(); ctx.translate(cx + bw/2 + 30, by + 2); ctx.scale(-1, 1); ctx.drawImage(IMG.wheat, 9*16, 0, 16, 16, 0, 0, 32, 32); ctx.restore();
   }
 }
+let valjBak = null; // startskärmens gräs och staket: en färdig bild i stället för ~600 rutor i varje bildruta
+function valjBakgrund(){
+  if(valjBak && valjBak.vw===VW) return valjBak;
+  const c = document.createElement('canvas'); c.width = VW/2; c.height = VH/2; c.vw = VW; const g = c.getContext('2d'); g.imageSmoothingEnabled = false;
+  g.setTransform(0.5, 0, 0, 0.5, 0, 0); g.fillStyle = grassBase; g.fillRect(0, 0, VW, VH);
+  for(let ty=0; ty*TS<VH+TS; ty++) for(let tx=0; tx*TS<VW+TS; tx++){ const dx = tx*TS, dy = ty*TS, hsh = ((tx*2654435761) ^ (ty*40503)) >>> 0;
+    if(plainGrass) g.drawImage(grassVar ? grassVar[(hsh>>>8)%4] : plainGrass, 0, 0, 16, 16, dx, dy, TS, TS);
+    if(hsh%100 < 7){ const d = GRASS_DECOR[hsh%GRASS_DECOR.length]; g.drawImage(IMG.grass, d[0]*16, d[1]*16, 16, 16, dx, dy, TS, TS); } }
+  if(IMG.fence) for(let x=0; x<VW; x+=TS) g.drawImage(IMG.fence, 4*16, 0, 16, 16, x, 2, TS, TS);
+  return valjBak = c;
+}
 function drawSelect(){
+  if(APP && window.ritaStartScen && plainGrass && !window.__UTANKLIPP){ ctx.drawImage(valjBakgrund(), 0, 0, VW, VH); window.ritaStartScen(); drawTitle(); return; }
   // pixlad vårmiljö byggd av paketets egna tiles i stället för egenritad himmel
   ctx.fillStyle = grassBase; ctx.fillRect(0, 0, VW, VH);
   for(let ty=0; ty*TS<VH+TS; ty++) for(let tx=0; tx*TS<VW+TS; tx++){
@@ -32793,7 +32816,11 @@ window.__FARM = (tx,ty,what)=>{ const t=map[ty*MW+tx]; if(!t) return 'no tile';
 
 // ===================== BOOT =====================
 let lastT = performance.now();
+// Hinner telefonen inte 60 bilder i sekunden blir takten jämna 30 i stället för ryckig: 90 bilder i rad över 21 ms i snitt slår på det.
+let HALV = false, taktN = 0, taktS = 0;
 function frame(now){
+  if(HALV && now - lastT < 27){ requestAnimationFrame(frame); return; }
+  const taktD = now - lastT; if(!HALV && taktD < 250){ taktS += taktD; if(++taktN >= 90){ if(taktS/taktN > 21 && !window.__UTANHALV) HALV = true; taktN = taktS = 0; } }
   const dt = Math.min(0.05, (now-lastT)/1000);
   lastT = now;
   update(dt);
@@ -41702,6 +41729,18 @@ window.__MASKINER = ()=>JSON.parse(JSON.stringify({ karror:M.karror.map(k=>({ ty
     if(document.hidden) ac.suspend().catch(()=>{}); else ac.resume().catch(()=>{});
   });
 
+  // ---- gamla telefoner (window.SVAG: iPhone 7 och äldre) ----
+  // En slinga i stereo och 48 kHz tar 22 MB per minut uppackad: gårdsslingan ensam 85 MB. De långa packas där upp i 24 kHz och en kanal, en fjärdedel.
+  let offAC = null;
+  function avkodare(ab){
+    if(!window.SVAG || ab.byteLength < 100000) return ac;
+    try{ return offAC || (offAC = new (window.OfflineAudioContext || window.webkitOfflineAudioContext)(1, 1, 24000)); }catch(e){ return ac; }
+  }
+  function litet(b){
+    if(!window.SVAG || b.numberOfChannels < 2 || b.duration < 10) return b;
+    try{ const m = ac.createBuffer(1, b.length, b.sampleRate), u = m.getChannelData(0), x = b.getChannelData(0), y = b.getChannelData(1);
+      for(let i=0; i<u.length; i++) u[i] = (x[i] + y[i])/2; return m; }catch(e){ return b; }
+  }
   // ---- filer: hämtas och avkodas vid första behovet ----
   function hamta(fil){
     if(buf[fil]) return Promise.resolve(buf[fil]);
@@ -41710,7 +41749,8 @@ window.__MASKINER = ()=>JSON.parse(JSON.stringify({ karror:M.karror.map(k=>({ ty
     return laddar[fil] = fetch(MAPP + fil + '.m4a')
       // iPhone: Capacitors filserver svarar ljudfiler med status 0 (ok = false) fast filen kom (APPLE-FEL.md, Beacon Beat 5c97e93).
       .then(r=>{ if((!r.ok && r.status !== 0)) throw new Error(r.status); return r.arrayBuffer(); })
-      .then(ab=>{ if(!ab || !ab.byteLength) throw new Error('tom fil'); return new Promise((ok, fel)=>ac.decodeAudioData(ab, ok, fel)); })   // callback-formen: äldre WebKit
+      .then(ab=>{ if(!ab || !ab.byteLength) throw new Error('tom fil'); const D = avkodare(ab); return new Promise((ok, fel)=>D.decodeAudioData(ab, ok, fel)); })   // callback-formen: äldre WebKit
+      .then(litet)
       .then(b=>{ buf[fil] = b; borjan[fil] = tystIBorjan(b); delete laddar[fil]; return b; })
       .catch(e=>{ saknas[fil] = String(e && e.message || e); delete laddar[fil]; return null; });
   }
@@ -42052,7 +42092,7 @@ window.__MASKINER = ()=>JSON.parse(JSON.stringify({ karror:M.karror.map(k=>({ ty
         continue;
       }
       if(l.laddar) continue;
-      if(mal <= 0){ stoppa(l.sp, TONA_LAGER[namn] || TONA_MILJO); delete lager[namn]; }
+      if(mal <= 0){ stoppa(l.sp, TONA_LAGER[namn] || TONA_MILJO); delete lager[namn]; setTimeout(()=>{ if(!lager[namn]) delete buf['miljo/' + namn]; }, 20000); } // tyst i 20 s: släpp minnet
       else if(Math.abs(l.sp.vol - mal) > 0.01) tona(l.sp, mal, TONA_MILJO);
     }
     if(I.ljud && vader==='storm' && !askaLaddad){ askaLaddad = true; [...ASKA, ...MULLER].forEach(f=>hamta('miljo/' + f)); }
