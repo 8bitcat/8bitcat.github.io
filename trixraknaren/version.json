@@ -1,7 +1,7 @@
 {
-  "version": "1.0.5",
-  "title": "Påminnelse, dela appen och fler appar",
+  "version": "1.0.6",
+  "title": "Dagens utmaning, övningar, veckomatch och fem nya språk",
   "minApp": "1.0",
-  "zip": "paket/trix-1.0.5.zip",
-  "sha256": "fec7d8cf5dc7b3d5c5716077d9ec709de47db87317133e62afa1ea75eaee9e37"
+  "zip": "paket/trix-1.0.6.zip",
+  "sha256": "c0eeb6d43ab345b07ca4277421e90542cbdb08a5ebbe6e83c82e271ae6afe70d"
 }
