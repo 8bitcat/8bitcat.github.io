@@ -1,6 +1,6 @@
 {
-  "version": "5.45.1",
-  "title": "Buttons now react to every tap, even when the menu is updating.",
-  "manifest": "app-paket/imperium-5.45.1.json",
-  "sha256": "1b7ee5d9c70c22f3eda5e23a5448fd99036c050a01fdcbdce7bac478b67e9504"
+  "version": "5.46.0",
+  "title": "The guide, the buttons and the weekly league work better, and the shop is clearer",
+  "manifest": "app-paket/imperium-5.46.0.json",
+  "sha256": "887546fd2992c17eb157ad8edddb27def9ec3bd8da5a9151165674fc59fa5a70"
 }
