@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "title": "A new loading screen with the coaster train shows how far the game has loaded",
-  "zip": "app-paket/park-1.0.3.zip",
-  "sha256": "3c2aa9dad29cdfdf2c2db303dbc771c9a29772c4f766f9cc14b1bf79ac5a0cb3"
+  "version": "1.1.0",
+  "title": "The Mountain: a new park with caves, building jobs and four coaster schools",
+  "zip": "app-paket/park-1.1.0.zip",
+  "sha256": "e75f12027d89d71c874fa7a7444a646fb022a410649feed6beb44331253245ae"
 }
