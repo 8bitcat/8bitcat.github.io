@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "title": "A new loading screen with the snorkel duck shows how far the game has loaded",
-  "zip": "app-paket/park-1.0.3.zip",
-  "sha256": "9d0f84a7274613b3a7ae15ed109ab83e4cec35740ea3d8e3a7a84823f80ef8e0"
+  "version": "1.1.0",
+  "title": "Jungle Island: a new park, four teams and a buried temple",
+  "zip": "app-paket/park-1.1.0.zip",
+  "sha256": "25cc6f25d28d910e00e7a553493f8f7a7cca015c807fa7e11bf400162f2ba0ff"
 }
