@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "title": "Snöravinen, veckans jättelast och ett tydligare sikte",
-  "zip": "app-paket/ravin-1.0.1.zip",
-  "sha256": "00449a3e9cd5a320f4eb9af1033c43a999ad48c877c2654d74b5b38aa00bbb60"
+  "version": "1.0.2",
+  "title": "Veckans jättelast syns på sidan I dag",
+  "zip": "app-paket/ravin-1.0.2.zip",
+  "sha256": "3ac6f360545a2c862d6b8538e0eae78a751dd595ea67428566603fd2593bc81a"
 }
