@@ -1,6 +1,6 @@
 {
-  "version": "1.1.1",
-  "title": "Loading screen and more reliable taps",
-  "zip": "app-paket/ember-1.1.1.zip",
-  "sha256": "733fcf93b99961aac7d4ddb002d5836638edb9582083a6a0620f3f1e3ce9f293"
+  "version": "1.1.2",
+  "title": "Rewards are never lost overnight, and the guide always finds its way",
+  "zip": "app-paket/ember-1.1.2.zip",
+  "sha256": "6c763ac328d9d0bc4d333f7ce4a0f1df1f3a9d555d096e3f4ff6609540d6a667"
 }
