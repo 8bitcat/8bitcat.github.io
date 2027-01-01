@@ -1,0 +1,528 @@
+{
+ "namn": "Sandcastle Builder: Crab War",
+ "namnforslag": [
+  "Tower Defense Games: Sand Keep",
+  "Tower Defense Games: Crab Bay",
+  "Tower Defense Games: Sandy Bay",
+  "Castle Defense: Tide & Crabs",
+  "Sandcastle Builder: Crab War",
+  "Beach Games: Castle Defense"
+ ],
+ "genre": "Tornförsvar där du gräver och bygger ett sandslott före högvattnet",
+ "genretagg": "tornförsvar",
+ "sokord": [
+  "tower defense games",
+  "castle defense",
+  "defense games",
+  "beach games",
+  "sandcastle",
+  "castle games",
+  "digging games",
+  "base defense"
+ ],
+ "undertitel": "Dig moats, build a castle base",
+ "pitch": "Gräv vallgravar och bygg torn av sand innan vattnet stiger och krabbarmén kommer för att ta din flagga.",
+ "fantasi": "På stranden Saltholm bestämmer den som har högst sandslott när tidvattnet vänder. Du är en liten sandriddare med hink och spade, och krabborna vill ha din flagga. Med vänner: ni försvarar en gemensam strand från var sitt håll, eller skickar era egna krabbor mot varandras slott. Allt går att spela ensam och utan nät.",
+ "sa_spelas_det": [
+  "Det är ebb och en klocka i form av en våglinje visar hur länge du hinner bygga",
+  "Dra fingret i sanden och gräv en vallgrav, så får du sand i hinken",
+  "Tryck ut torn med hinken: snäckkastare, vattenspruta eller vindflöjt",
+  "Vattnet stiger, fyller dina gravar och styr vilken väg krabborna kan gå",
+  "Krabborna kommer i vågor medan du lagar murar och släpper vatten ur dammluckan",
+  "Vattnet drar sig tillbaka och lämnar snäckor, drivved och skatter på stranden",
+  "Köp en bättre hink eller ett nytt torn och se nästa våg i kikaren"
+ ],
+ "karnloop": [
+  "Gräv vallgravar i sanden",
+  "Tryck ut torn med hinken",
+  "Vattnet stiger och krabborna anfaller",
+  "Plocka snäckor när vattnet drar sig tillbaka",
+  "Uppgradera hinkar, torn och flaggan"
+ ],
+ "skiss": "+----------------------------+\n| 830 snäckor   Tidvatten 7/15|\n|~~~~~~~~~~~~~~~~~~~~~~~~~~~~|\n|  krabba  krabba   krabba   |\n|     \\/      |       \\/     |\n|  ####~~~~~~~~~~~~~~####    |\n|  #  [torn]      [torn] #   |\n|  #      ~~~ grav ~~~   #   |\n|  #    [  SLOTT >F  ]   #   |\n|  ####################      |\n|                            |\n| Vatten: =======>...  40 s  |\n|----------------------------|\n| Spade  Hink  Torn  Lucka   |",
+ "progression": "Sju stränder med 15 tidvatten var: Saltholm, Snäckviken, Piren, Korallrevet, Vraket, Isstranden och Vulkanön. Man låser upp 14 torn, 10 hinkformer, 24 sorters fiender och en hjälte per strand. Nästa strand syns vid horisonten och kikaren visar vad nästa våg består av.",
+ "retention": [
+  "Dagens strand har samma sand och samma krabbor för alla, med en topplista bland vänner",
+  "Snäckodlingen och drivvedsverkstaden blir klara medan man är borta",
+  "Snäckalbumet med 60 snäckor fylls på av det vattnet lämnar efter varje tidvatten"
+ ],
+ "notiser": [
+  "Lokal: «Det är ebb och stranden är full av snäckor.»",
+  "Lokal: «Den nya hinken är färdigsnidad.»",
+  "Server: «Din vän behöver hjälp att hålla norra muren i kväll.»"
+ ],
+ "betalplan": {
+  "modell": "Spelet är gratis och alla stränder går att klara med de torn man får. Spelaren betalar för en extra hjälpreda, för snyggare slott och för att bli klar fortare med verkstaden. Köpen svarar på situationer man just har varit i, till exempel när en mur brast.",
+  "kop": [
+   {
+    "namn": "Strandväska",
+    "pris": "29 kr",
+    "vad": "1 200 snäckor, 60 pärlor och en gyllene hink som gör torn 10 procent tåligare",
+    "nar": "Efter det femte tidvattnet, på resultatet efter en vinst",
+    "varfor": "Spelaren har sett hur mycket en bättre hink betyder och vill prova större slott"
+   },
+   {
+    "namn": "Eremiten Bo",
+    "pris": "59 kr",
+    "vad": "En eremitkräfta som för alltid lagar en mur åt gången under striden",
+    "nar": "Efter ett förlorat tidvatten där flaggan togs med mindre än en femtedel av vågen kvar",
+    "varfor": "Muren brast när man hade händerna fulla på andra sidan"
+   },
+   {
+    "namn": "Glasslott",
+    "pris": "39 kr",
+    "vad": "Torn, murar och flagga som ser ut som glass och strösocker, bara utseende",
+    "nar": "I slottsmenyn när man väljer flagga",
+    "varfor": "Slottet visas för vänner och i dagens topplista"
+   },
+   {
+    "namn": "Pärlpåse",
+    "pris": "49 kr",
+    "vad": "220 pärlor till verkstadstid, extra spadtag och ovanliga flaggor",
+    "nar": "I verkstaden när pärlorna inte räcker",
+    "varfor": "Ett nytt torn är nästan klart inför en svår strand"
+   },
+   {
+    "namn": "Hela stranden",
+    "pris": "119 kr",
+    "vad": "Eremiten Bo, Glasslott, Piratslott och 400 pärlor",
+    "nar": "När den tredje stranden öppnas, bara i butiken",
+    "varfor": "Spelaren har hållit ut en vecka och vill ha allt samlat till lägre pris"
+   }
+  ],
+  "forsta_kop_nar": "Efter det femte tidvattnet, ungefär 18 minuter in, och bara efter en vinst.",
+  "princip": "Inga annonser, inga torn som bara går att köpa för pengar och varje strand är provspelad utan köp."
+ },
+ "balansplan": {
+  "tempo": "Den första krabban stoppas efter 25 sekunder och ger 20 snäckor. Första uppgraderingen kostar 100 snäckor och nås efter det första tidvattnet, cirka 3,5 minuter. Ett tidvatten tar cirka 4 minuter och räcker till två köp, alltså ungefär 2 minuter mellan köpen även dag 10.",
+  "priser": "Uppgraderingar kostar ×1,15 per nivå. Snäckorna per tidvatten växer ×1,30 från ett tidvatten till nästa, vilket är nästan lika mycket som två prissteg (×1,32). Fiendernas hälsa växer ×1,12 per tidvatten och börjar om lägre på en ny strand. Snäckodlingen ger högst 1,5 gånger ett pass på 20 minuter per dygn.",
+  "vantan": "Flagga 60 s, hinkform 10 min, torn 45 min, hjältens utrustning 2 h och fyren 6 h. Under tiden spelar man tidvatten, dagens strand och letar snäckor. Hoppen kostar 6, 15, 29 och 62 pärlor och det första är gratis. Gratisspelaren tjänar in cirka hälften av pärlorna.",
+  "dagar": [
+   "Dag 1: Saltholm, spaden, två torn och de första fem tidvattnen",
+   "Dag 2: dagens strand och snäckalbumet",
+   "Dag 3: dammluckan som släpper en flodvåg",
+   "Dag 4: verkstaden med egna hinkformer",
+   "Dag 5: flygande måsar som stjäl sand",
+   "Dag 6: Snäckviken öppnar med två flaggor att skydda",
+   "Dag 7: försvara en strand ihop med en vän",
+   "Dag 8: första hjälten, Hinkriddaren",
+   "Dag 9: våt och torr sand som beter sig olika",
+   "Dag 10: kungskrabban, den första stora bossen",
+   "Dag 11: skattkartor som man gräver efter mellan vågorna",
+   "Dag 12: Piren öppnar med broar och pålar",
+   "Dag 13: nattvatten med lysande maneter",
+   "Dag 14: slottstävling där formen ger poäng"
+  ],
+  "allt_upplast": "7 stränder gånger 15 tidvatten är 105. Med fem tidvatten på 20 minuter blir det dag 21. Efter det finns dagens strand, oändligt högvatten och vänmatcher.",
+  "kopare": "Ordningen är Strandväska, sedan Eremiten Bo och slotten, sist pärlor. Den som köper allt kommer fram ungefär 1,5 gånger fortare. Högst ett erbjudande per pass, och aldrig två förluster i rad med samma ruta."
+ },
+ "drivkrafter": {
+  "krok": "Spelaren drar fingret i våt sand och en vallgrav öppnar sig precis där. Vattnet rinner in, den första krabban plumsar i och flyter bort. Det är roligt att bara gräva, och nästa krabba är redan på väg.",
+  "loop": "Man bygger, vattnet kommer och man ser direkt om planen höll. Ett tidvatten till lockar eftersom man vet vilken mur som brast och nästa torn bara saknar några snäckor. Vattnet gör att samma strand aldrig spelas likadant två gånger.",
+  "aterkomst": "I morgon finns en ny dagens strand, tornet i verkstaden är klart och vattnet har lämnat nya snäckor. Albumet visar vilka som saknas. Slottet står kvar som man lämnade det, även om man är borta länge.",
+  "intakt": "Strandväska för 29 kr är första köpet och Eremiten Bo för 59 kr är det köp som märks mest i spelet. Glasslott kostar 39 kr, Pärlpåse 49 kr och Hela stranden 119 kr. Inga annonser och ingen spårning.",
+  "kopdrivare": "När flaggan tas precis före slutet visar resultatet exakt vilken mur som brast och att Bo hade kunnat laga den. Bredvid ligger gratisvägen: bygg om och försök igen direkt. Slottens utseende lockar när man ser vännernas slott.",
+  "progression": "Bo ger en extra hand, inte starkare torn, så skickligheten avgör fortfarande. Pärlor kortar väntan i verkstaden. Alla torn, hjältar och stränder nås genom att spela."
+ },
+ "stilval": [
+  {
+   "stil": "low poly",
+   "genre": 5,
+   "malgrupp": 5,
+   "sticker_ut": 4,
+   "bygga": 3,
+   "varfor": "Hinkformade torn, djupa vallgravar och stigande vatten läses tydligt snett uppifrån, och kantiga krabbor med kapsylhjälmar ger en egen profil mot sökordets mysiga sandbyggare, men varje modell kräver arbete i Blender.",
+   "summa": 17
+  },
+  {
+   "stil": "pixel",
+   "genre": 3,
+   "malgrupp": 3,
+   "sticker_ut": 4,
+   "bygga": 5,
+   "varfor": "Snabbast att bygga och klarar stora krabbarméer, men grävda höjdskillnader och stigande vatten blir svårare att läsa i 16-bildpunktsrutor och formbar sand tappar sin känsla.",
+   "summa": 15
+  },
+  {
+   "stil": "3D (three.js)",
+   "genre": 5,
+   "malgrupp": 4,
+   "sticker_ut": 3,
+   "bygga": 1,
+   "varfor": "Riktig 3D ger bäst grävning, vatten och kamera, men den tar längst tid, är tung i webbvyn på äldre telefoner och ligger närmast de 3D- och sandsimuleringsspel som redan syns på sökordet.",
+   "summa": 13
+  }
+ ],
+ "grafikstil": "low poly",
+ "grafikstil_varfor": "Low poly vann med 17 poäng mot 15 för pixel och 13 för three.js, eftersom den visar djup i vallgravar, tornhöjd och vattennivå tydligt, vilket hela spelet bygger på. Den ger också krabbarmén en egen humoristisk profil bland sökordets lugna sandbyggare, och renderade Blender-modeller kostar betydligt mindre arbete än riktig 3D i webbvyn.",
+ "stil": "Low poly-strand snett uppifrån med varm sand, turkost vatten, kantiga krabbor med hjälmar av kapsyler, torn formade av hinkar och flaggor av glasspinnar. Menyerna är badlakan, träskyltar och snäckor.",
+ "ljud": "Ukulele och lätta trummor som blir snabbare när vattnet stiger. Spadens krasande, hinkens plopp och krabbornas klapprande klor görs i kod i 1.0.",
+ "palett": [
+  "#2b3a4a",
+  "#c98a4b",
+  "#ffe8bf",
+  "#2fa9a4",
+  "#ef6a4c"
+ ],
+ "bildprompt": "Low poly sandcastle on a sunny beach seen from above at an angle, curved moats filling with turquoise water, small armored crabs marching toward the castle, shell-throwing sand towers, a red flag on top, warm light, toy-like, no text",
+ "motor": "Ny motor med rutnät för sand och vatten. Blender-skripten från Survive the Sea används för modellerna. Inget kopieras från Marble Fort eller Castle Builder.",
+ "produktionsdagar": 3,
+ "risker": [
+  "Vattnet måste vara lätt att förstå. Det räknas därför på ett enkelt rutnät, och pilar visar vart det rinner",
+  "Spelaren kan gräva så att krabborna inte når fram. Då simmar de långsamt över vattnet, så att vågen alltid tar slut",
+  "Spelet får inte likna våra två andra försvarsspel. Grävandet och tidvattnet måste synas i första skärmbilden"
+ ],
+ "varfor": "Alla har byggt ett sandslott och försökt rädda det från vågorna. Den känslan förklarar reglerna utan text, och genrens spelare är vana vid att uppgradera länge.",
+ "poang": {
+  "marknad": 4,
+  "konkurrens": 1,
+  "produktion": 4,
+  "retention": 4,
+  "intakt": 5,
+  "originalitet": 5,
+  "konkurrens_ai": 3,
+  "marknad_ai": 5,
+  "totalt": 23
+ },
+ "kop": [
+  {
+   "namn": "Strandväska",
+   "pris": "29 kr",
+   "vad": "1 200 snäckor, 60 pärlor och en gyllene hink som gör torn 10 procent tåligare",
+   "nar": "Efter det femte tidvattnet, på resultatet efter en vinst",
+   "varfor": "Spelaren har sett hur mycket en bättre hink betyder och vill prova större slott"
+  },
+  {
+   "namn": "Eremiten Bo",
+   "pris": "59 kr",
+   "vad": "En eremitkräfta som för alltid lagar en mur åt gången under striden",
+   "nar": "Efter ett förlorat tidvatten där flaggan togs med mindre än en femtedel av vågen kvar",
+   "varfor": "Muren brast när man hade händerna fulla på andra sidan"
+  },
+  {
+   "namn": "Glasslott",
+   "pris": "39 kr",
+   "vad": "Torn, murar och flagga som ser ut som glass och strösocker, bara utseende",
+   "nar": "I slottsmenyn när man väljer flagga",
+   "varfor": "Slottet visas för vänner och i dagens topplista"
+  },
+  {
+   "namn": "Pärlpåse",
+   "pris": "49 kr",
+   "vad": "220 pärlor till verkstadstid, extra spadtag och ovanliga flaggor",
+   "nar": "I verkstaden när pärlorna inte räcker",
+   "varfor": "Ett nytt torn är nästan klart inför en svår strand"
+  },
+  {
+   "namn": "Hela stranden",
+   "pris": "119 kr",
+   "vad": "Eremiten Bo, Glasslott, Piratslott och 400 pärlor",
+   "nar": "När den tredje stranden öppnas, bara i butiken",
+   "varfor": "Spelaren har hållit ut en vecka och vill ha allt samlat till lägre pris"
+  }
+ ],
+ "id": "k-202701010457-2",
+ "omgang": "o-202701010457",
+ "status": "nytt",
+ "skapad": "2027-01-01T05:02:47",
+ "tidigare_namn": "Tower Defense Games: Sand Keep",
+ "namnval": [
+  {
+   "namn": "Sandcastle Builder: Crab War",
+   "sokord": "sandcastle",
+   "efterfragan": 47002,
+   "konkurrens": 0,
+   "sokt": 76,
+   "svarighet": 18,
+   "poang": 54,
+   "krock": null
+  },
+  {
+   "namn": "Beach Games: Castle Defense",
+   "sokord": "beach games",
+   "efterfragan": 57365,
+   "konkurrens": 0,
+   "sokt": 60,
+   "svarighet": 26,
+   "poang": 47,
+   "krock": null
+  },
+  {
+   "namn": "Tower Defense Games: Sand Keep",
+   "sokord": "tower defense games",
+   "efterfragan": 801404,
+   "konkurrens": 1,
+   "sokt": 86,
+   "svarighet": 65,
+   "poang": 33,
+   "krock": null
+  },
+  {
+   "namn": "Tower Defense Games: Crab Bay",
+   "sokord": "tower defense games",
+   "efterfragan": 801404,
+   "konkurrens": 1,
+   "sokt": 86,
+   "svarighet": 65,
+   "poang": 33,
+   "krock": null
+  },
+  {
+   "namn": "Tower Defense Games: Sandy Bay",
+   "sokord": "tower defense games",
+   "efterfragan": 801404,
+   "konkurrens": 1,
+   "sokt": 86,
+   "svarighet": 65,
+   "poang": 33,
+   "krock": null
+  },
+  {
+   "namn": "Castle Defense: Tide & Crabs",
+   "sokord": "castle defense",
+   "efterfragan": 342583,
+   "konkurrens": 1,
+   "sokt": 50,
+   "svarighet": 61,
+   "poang": 23,
+   "krock": null
+  }
+ ],
+ "namn_varfor": "«Sandcastle Builder: Crab War» innehåller sökordet «sandcastle»: efterfrågan 76 av 100 och svårighet 18 av 100. Det ger 54 poäng, mot 47 för «Beach Games: Castle Defense».",
+ "sokordMatt": [
+  {
+   "ord": "tower defense games",
+   "efterfragan": 801404,
+   "konkurrens": 1,
+   "spel": 10,
+   "antal": 10,
+   "svarighet": 65,
+   "sokt": 86,
+   "poang": 30
+  },
+  {
+   "ord": "castle defense",
+   "efterfragan": 342583,
+   "konkurrens": 1,
+   "spel": 10,
+   "antal": 10,
+   "svarighet": 61,
+   "sokt": 50,
+   "poang": 20
+  },
+  {
+   "ord": "defense games",
+   "efterfragan": 1077226,
+   "konkurrens": 3,
+   "spel": 10,
+   "antal": 10,
+   "svarighet": 67,
+   "sokt": 84,
+   "poang": 28
+  },
+  {
+   "ord": "beach games",
+   "efterfragan": 57365,
+   "konkurrens": 0,
+   "spel": 9,
+   "antal": 9,
+   "svarighet": 26,
+   "sokt": 60,
+   "poang": 44
+  },
+  {
+   "ord": "sandcastle",
+   "efterfragan": 47002,
+   "konkurrens": 0,
+   "spel": 7,
+   "antal": 10,
+   "svarighet": 18,
+   "sokt": 76,
+   "poang": 51
+  },
+  {
+   "ord": "castle games",
+   "efterfragan": 612360,
+   "konkurrens": 2,
+   "spel": 9,
+   "antal": 10,
+   "svarighet": 63,
+   "sokt": 52,
+   "poang": 18
+  },
+  {
+   "ord": "digging games",
+   "efterfragan": 1767829,
+   "konkurrens": 3,
+   "spel": 10,
+   "antal": 10,
+   "svarighet": 62,
+   "sokt": 84,
+   "poang": 32
+  },
+  {
+   "ord": "base defense",
+   "efterfragan": 114057,
+   "konkurrens": 0,
+   "spel": 10,
+   "antal": 10,
+   "svarighet": 56,
+   "sokt": 62,
+   "poang": 27
+  }
+ ],
+ "huvudsokord": "sandcastle",
+ "namnvalT": "2027-01-01T05:10:30",
+ "stilvalT": "2027-01-01T05:10:48",
+ "konkurrens": {
+  "kalla": "App Store-data",
+  "land": "us",
+  "sokord": [
+   "tower defense games",
+   "castle defense",
+   "defense games"
+  ],
+  "t": "2027-01-01T04:14:08.271Z",
+  "antal": 58,
+  "median": 59698,
+  "over10k": 5,
+  "poang": 1,
+  "topp": [
+   {
+    "namn": "Last War:Survival",
+    "betyg": 454241,
+    "snitt": 4.7,
+    "pris": "Free",
+    "saljare": "FUNFLY PTE. LTD.",
+    "lank": "https://apps.apple.com/us/app/last-war-survival/id6448786147?uo=4",
+    "ikon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/92/07/7e920703-6d6f-6773-a0f1-a685e6577783/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "genre": "Games",
+    "id": 6448786147,
+    "spel": true
+   },
+   {
+    "namn": "Stick War: Legacy",
+    "betyg": 88202,
+    "snitt": 4.8,
+    "pris": "Free",
+    "saljare": "1004319 Alberta Ltd",
+    "lank": "https://apps.apple.com/us/app/stick-war-legacy/id1001780528?uo=4",
+    "ikon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/50/94/855094e3-922a-8b5a-b305-4d50bce5d9a4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "genre": "Games",
+    "id": 1001780528,
+    "spel": true
+   },
+   {
+    "namn": "Bloons TD 6 NETFLIX",
+    "betyg": 81329,
+    "snitt": 4.9,
+    "pris": "Free",
+    "saljare": "Netflix, Inc.",
+    "lank": "https://apps.apple.com/us/app/bloons-td-6-netflix/id1671633204?uo=4",
+    "ikon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/67/55/bd675571-3aec-c954-d33b-ef9cb6c16fcc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "genre": "Games",
+    "id": 1671633204,
+    "spel": true
+   },
+   {
+    "namn": "Kingdom Rush Tower Defense TD",
+    "betyg": 77909,
+    "snitt": 4.8,
+    "pris": "Free",
+    "saljare": "Ironhide S.A.",
+    "lank": "https://apps.apple.com/us/app/kingdom-rush-tower-defense-td/id516378985?uo=4",
+    "ikon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/78/3b/0b783ba9-8e00-db00-baef-4a6c004549ca/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.jpg",
+    "genre": "Games",
+    "id": 516378985,
+    "spel": true
+   },
+   {
+    "namn": "Raid Rush: Tower Defense TD",
+    "betyg": 59698,
+    "snitt": 4.5,
+    "pris": "Free",
+    "saljare": "Panteon Yazilim Oyun Egitim Teknolojileri ve Hizmetleri Sanayi Ticaret Anonim Sirketi",
+    "lank": "https://apps.apple.com/us/app/raid-rush-tower-defense-td/id1662335371?uo=4",
+    "ikon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/99/b0/8f99b007-62a9-61be-9a78-0fa47516e6ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "genre": "Games",
+    "id": 1662335371,
+    "spel": true
+   },
+   {
+    "namn": "Boom Castle: Tower Defense TD",
+    "betyg": 9178,
+    "snitt": 4.7,
+    "pris": "Free",
+    "saljare": "Terahype s.r.o.",
+    "lank": "https://apps.apple.com/us/app/boom-castle-tower-defense-td/id6502820312?uo=4",
+    "ikon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/c0/f0/25c0f047-3d58-b70c-64d6-e08019c81171/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "genre": "Games",
+    "id": 6502820312,
+    "spel": true
+   },
+   {
+    "namn": "Nightfall: Kingdom Frontier TD",
+    "betyg": 7547,
+    "snitt": 4.9,
+    "pris": "Free",
+    "saljare": "Fansipan Limited",
+    "lank": "https://apps.apple.com/us/app/nightfall-kingdom-frontier-td/id6621272416?uo=4",
+    "ikon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/92/f9/d292f9e4-a644-18c2-830b-8b1c063aa0c1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "genre": "Games",
+    "id": 6621272416,
+    "spel": true
+   },
+   {
+    "namn": "Tactical War: Tower Defense",
+    "betyg": 3719,
+    "snitt": 4.6,
+    "pris": "Free",
+    "saljare": "Binary Punch s.r.o.",
+    "lank": "https://apps.apple.com/us/app/tactical-war-tower-defense/id993158106?uo=4",
+    "ikon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/15/bf/6b15bf79-45c4-fdac-08b2-0f867945e3e8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "genre": "Games",
+    "id": 993158106,
+    "spel": true
+   },
+   {
+    "namn": "Battle Strategy: Tower Defense",
+    "betyg": 3501,
+    "snitt": 4.7,
+    "pris": "Free",
+    "saljare": "Zygle Ltd",
+    "lank": "https://apps.apple.com/us/app/battle-strategy-tower-defense/id6447466185?uo=4",
+    "ikon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/25/97/63259787-201e-d657-4c18-fe8fb02a5099/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "genre": "Games",
+    "id": 6447466185,
+    "spel": true
+   },
+   {
+    "namn": "Grow Castle!",
+    "betyg": 2230,
+    "snitt": 4.5,
+    "pris": "Free",
+    "saljare": "YONG OK PARK",
+    "lank": "https://apps.apple.com/us/app/grow-castle/id1133478462?uo=4",
+    "ikon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/71/57/8b7157aa-daa2-ba37-2555-6a73ee5e72bd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "genre": "Games",
+    "id": 1133478462,
+    "spel": true
+   }
+  ]
+ },
+ "bonus": 0,
+ "namnKoll": {
+  "ledigt": true,
+  "provade": [
+   {
+    "namn": "Sandcastle Builder: Crab War",
+    "ledigt": true,
+    "krockar": []
+   }
+  ],
+  "t": "2027-01-01T05:14:15"
+ },
+ "sida": "/studio/koncept/k-202701010457-2/",
+ "bildStil": "low poly",
+ "dator": "mac"
+}
