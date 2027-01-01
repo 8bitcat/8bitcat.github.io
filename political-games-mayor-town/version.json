@@ -1,4 +1,6 @@
 {
-  "version": "1.0.0",
-  "title": "Mayor Town"
+  "version": "1.0.1",
+  "title": "New look, new sounds and a new vote every week",
+  "zip": "app-paket/mayortown-1.0.1.zip",
+  "sha256": "fdc851351447841939692ee1ffef28b98be04a1ffd03f89547c915b134d780a3"
 }
