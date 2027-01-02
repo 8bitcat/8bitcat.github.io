@@ -1,6 +1,6 @@
 {
-  "version": "1.1.6",
-  "title": "A new loading screen with a progress bar",
-  "zip": "app-paket/hospital-1.1.6.zip",
-  "sha256": "3c2bb794cb0938149eb843561897231cb00254676e4fe5677dd7c024f4a7980e"
+  "version": "1.2.0",
+  "title": "Green River: a third hospital, boat trips, four foundations and two crash fixes",
+  "zip": "app-paket/hospital-1.2.0.zip",
+  "sha256": "5378c0e1ea654868582a9b3d283dcc34a58df23e969d8a483aee6948cfbb8b2a"
 }
