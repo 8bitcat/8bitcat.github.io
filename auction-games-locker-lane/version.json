@@ -1,6 +1,6 @@
 {
-  "version": "1.1.2",
-  "title": "Ny laddningsskärm och nattauktionshelg 8–10 januari",
-  "zip": "app-paket/lockerlane-1.1.2.zip",
-  "sha256": "23e5d91a26fce69607099978b52f5e08799ec08deb6e32932ebbb4bdc0b02b83"
+  "version": "1.2.0",
+  "title": "Harbor Auction: sealed containers, four auction houses and a harbor to build",
+  "zip": "app-paket/lockerlane-1.2.0.zip",
+  "sha256": "347258ae2f757f3100efb6caf31174ff6f8d8083dda89786b49e4cb34937811e"
 }
