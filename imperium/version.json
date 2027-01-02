@@ -1,6 +1,6 @@
 {
-  "version": "5.46.0",
-  "title": "The guide, the buttons and the weekly league work better, and the shop is clearer",
-  "manifest": "app-paket/imperium-5.46.0.json",
-  "sha256": "887546fd2992c17eb157ad8edddb27def9ec3bd8da5a9151165674fc59fa5a70"
+  "version": "5.47.0",
+  "title": "Campaigns against your rivals: 30 new days and three new sides",
+  "manifest": "app-paket/imperium-5.47.0.json",
+  "sha256": "5dc2af464e53c730ce5f032d6cdd2f834cfdee54b9696ca70b16d5103740424b"
 }
